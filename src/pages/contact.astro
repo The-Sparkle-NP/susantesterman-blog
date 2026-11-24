@@ -1,0 +1,91 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Contact"
+			description="Get in touch with Susan — questions, story ideas, press inquiries, and friendly hellos all welcome."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<article class="prose">
+				<p class="eyebrow centered">Contact</p>
+				<h1 class="centered">Say hello</h1>
+				<p class="lede centered">
+					I love hearing from readers — questions, story ideas, and friendly notes all land
+					in the same inbox.
+				</p>
+				<hr />
+
+				<h2>Write to me</h2>
+				<p>
+					The best way to reach me is email:
+					<br />
+					<a href="mailto:edenwellnesskc@gmail.com" class="email">edenwellnesskc@gmail.com</a>
+				</p>
+
+				<h2>What to include</h2>
+				<ul>
+					<li>
+						<strong>If you're a reader:</strong> tell me what you're wrestling with. I
+						save every question and a lot of them become posts.
+					</li>
+					<li>
+						<strong>If you're a brand or PR:</strong> please include the product, the ask,
+						and whether it's gifted or paid. I only cover things I actually use.
+					</li>
+					<li>
+						<strong>If you want to syndicate or quote something:</strong> I almost always
+						say yes if you link back and credit the piece.
+					</li>
+				</ul>
+
+				<h2>Response time</h2>
+				<p>
+					I answer in batches, usually on Sundays. If you don't hear back within two weeks,
+					please forgive me and nudge me again.
+				</p>
+
+				<h2>Advertising on the site</h2>
+				<p>
+					This site is monetized through Google AdSense. If you're an advertiser interested
+					in a direct placement or sponsored post instead, email me with your brand and
+					campaign details.
+				</p>
+
+				<p class="signoff">— Susan</p>
+			</article>
+		</main>
+		<Footer />
+
+		<style>
+			.lede {
+				font-family: var(--font-serif);
+				font-size: 1.4rem;
+				color: var(--ink-soft);
+				font-style: italic;
+				max-width: 600px;
+				margin: 0.5em auto 1em;
+			}
+			.email {
+				font-family: var(--font-serif);
+				font-size: 1.3rem;
+				color: var(--accent-dark);
+			}
+			.signoff {
+				font-family: var(--font-serif);
+				font-size: 1.3rem;
+				font-style: italic;
+				color: var(--ink);
+				margin-top: 2em;
+			}
+		</style>
+	</body>
+</html>

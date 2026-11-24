@@ -1,0 +1,91 @@
+---
+/**
+ * Google AdSense ad slot.
+ *
+ * Usage:
+ *   <AdSlot slot="1234567890" />
+ *   <AdSlot slot="1234567890" format="fluid" layoutKey="-6t+ed+2i-1n-4w" />
+ *   <AdSlot label="In-article" slot="1234567890" />
+ *
+ * The slot ID comes from your AdSense dashboard after you create an ad unit.
+ * Until you set ADSENSE_PUBLISHER_ID in src/consts.ts AND pass a real slot,
+ * this renders a visible placeholder box so the layout is still right while
+ * you wait for AdSense approval.
+ */
+import { ADSENSE_PUBLISHER_ID } from '../consts';
+
+interface Props {
+	slot?: string;
+	format?: string;
+	responsive?: boolean;
+	layoutKey?: string;
+	label?: string;
+	style?: string;
+}
+
+const {
+	slot,
+	format = 'auto',
+	responsive = true,
+	layoutKey,
+	label = 'Advertisement',
+	style = 'display:block',
+} = Astro.props;
+
+const liveMode = Boolean(ADSENSE_PUBLISHER_ID && slot);
+---
+
+<aside class="ad-slot" aria-label={label}>
+	<span class="ad-label">{label}</span>
+	{
+		liveMode ? (
+			<ins
+				class="adsbygoogle"
+				style={style}
+				data-ad-client={ADSENSE_PUBLISHER_ID}
+				data-ad-slot={slot}
+				data-ad-format={format}
+				data-ad-layout-key={layoutKey}
+				data-full-width-responsive={responsive ? 'true' : 'false'}
+			/>
+			<script is:inline>
+				(adsbygoogle = window.adsbygoogle || []).push({});
+			</script>
+		) : (
+			<div class="ad-placeholder">
+				<span>Ad space — live once AdSense is approved</span>
+			</div>
+		)
+	}
+</aside>
+
+<style>
+	.ad-slot {
+		margin: 2.5em auto;
+		max-width: 100%;
+		text-align: center;
+	}
+	.ad-label {
+		display: block;
+		font-size: 0.7rem;
+		letter-spacing: 0.15em;
+		text-transform: uppercase;
+		color: var(--muted);
+		margin-bottom: 0.4em;
+	}
+	.ad-placeholder {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 90px;
+		border: 1px dashed var(--rule);
+		border-radius: 8px;
+		color: var(--muted);
+		font-size: 0.85rem;
+		background: var(--cream-deep);
+	}
+	.adsbygoogle {
+		display: block;
+		min-height: 90px;
+	}
+</style>

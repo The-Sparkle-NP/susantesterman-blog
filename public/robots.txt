@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://susantesterman.com/sitemap-index.xml

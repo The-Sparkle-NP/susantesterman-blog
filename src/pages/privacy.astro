@@ -1,0 +1,150 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+
+const lastUpdated = 'November 23, 2026';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Privacy Policy"
+			description={`How ${SITE_TITLE} collects, uses, and protects your information.`}
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<article class="prose">
+				<p class="eyebrow">Privacy Policy</p>
+				<h1>Privacy Policy</h1>
+				<p class="muted"><em>Last updated: {lastUpdated}</em></p>
+				<hr />
+
+				<p>
+					Your privacy matters. This page explains what information {SITE_TITLE} ("we,"
+					"our," or "us") collects about visitors, how it's used, and the choices you have.
+					If you have questions, write to us via the <a href="/contact/">contact page</a>.
+				</p>
+
+				<h2>Information we collect</h2>
+				<p>
+					{SITE_TITLE} is a personal blog. We collect two kinds of information:
+				</p>
+				<ul>
+					<li>
+						<strong>Information you give us voluntarily</strong> — for example, your name
+						and email address when you write to us, or comment information if commenting is
+						enabled.
+					</li>
+					<li>
+						<strong>Information collected automatically</strong> — such as your IP address,
+						browser type, device information, referring URL, pages viewed, and time spent
+						on pages. This information is collected through standard log files and
+						analytics cookies.
+					</li>
+				</ul>
+
+				<h2>How we use information</h2>
+				<p>We use the information we collect to:</p>
+				<ul>
+					<li>Operate, maintain, and improve the site.</li>
+					<li>Understand which posts and topics readers are interested in.</li>
+					<li>Respond to messages you send us.</li>
+					<li>Comply with legal obligations.</li>
+				</ul>
+
+				<h2>Cookies and tracking technologies</h2>
+				<p>
+					We use cookies and similar technologies for analytics and advertising. You can
+					control cookies through your browser settings. Disabling cookies may affect your
+					experience on the site.
+				</p>
+
+				<h2>Google AdSense and third-party advertising</h2>
+				<p>
+					This site uses Google AdSense to display ads. Google is a third-party vendor and
+					uses cookies to serve ads based on your prior visits to this website and other
+					websites. Google's use of advertising cookies enables it and its partners to
+					serve ads based on your visit to our site and/or other sites on the Internet.
+				</p>
+				<p>
+					You may opt out of personalized advertising by visiting
+					<a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">
+						Google Ads Settings
+					</a>. You can also opt out of a third-party vendor's use of cookies for
+					personalized advertising by visiting
+					<a href="https://www.aboutads.info/" target="_blank" rel="noopener">
+						aboutads.info
+					</a>.
+				</p>
+				<p>
+					For EU/UK/EEA visitors, you'll be shown a consent management notice that lets you
+					choose what cookies to allow before any non-essential tracking begins.
+				</p>
+
+				<h2>Google Analytics</h2>
+				<p>
+					If enabled, we use Google Analytics to understand how visitors use the site.
+					Google Analytics may collect your IP address and set its own cookies. You can opt
+					out by installing the
+					<a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">
+						Google Analytics opt-out browser add-on
+					</a>.
+				</p>
+
+				<h2>Affiliate links and sponsored content</h2>
+				<p>
+					Some posts may contain affiliate links, meaning we earn a small commission if you
+					click and purchase, at no additional cost to you. Any affiliate relationships and
+					sponsored posts are clearly disclosed within the post itself.
+				</p>
+
+				<h2>How we protect your information</h2>
+				<p>
+					We take reasonable precautions to protect any information you share with us.
+					However, no method of transmission over the Internet is 100% secure, so we can't
+					guarantee absolute security.
+				</p>
+
+				<h2>Your rights</h2>
+				<p>
+					Depending on where you live, you may have the right to access, correct, or delete
+					personal information we have about you, or to opt out of certain processing. To
+					make a request, please <a href="/contact/">contact us</a>.
+				</p>
+
+				<h2>Children's privacy</h2>
+				<p>
+					{SITE_TITLE} is not directed to children under 13. We do not knowingly collect
+					personal information from children under 13.
+				</p>
+
+				<h2>Changes to this policy</h2>
+				<p>
+					We may update this Privacy Policy from time to time. Changes will be posted on
+					this page with an updated "Last updated" date. Significant changes will be
+					announced on the homepage.
+				</p>
+
+				<h2>Medical disclaimer</h2>
+				<p>
+					{SITE_TITLE} shares personal opinion and experience on health, wellness, and
+					beauty topics. Nothing on this site is medical advice. Always consult a qualified
+					healthcare provider before making decisions about your health, medications,
+					supplements, or medical treatments.
+				</p>
+
+				<h2>Contact</h2>
+				<p>
+					Questions about this Privacy Policy? Reach us at the
+					<a href="/contact/">contact page</a>.
+				</p>
+			</article>
+		</main>
+		<Footer />
+	</body>
+</html>

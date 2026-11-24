@@ -1,0 +1,131 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import BaseHead from '../../components/BaseHead.astro';
+import Footer from '../../components/Footer.astro';
+import FormattedDate from '../../components/FormattedDate.astro';
+import Header from '../../components/Header.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { CATEGORIES, SITE_TITLE } from '../../consts';
+
+export async function getStaticPaths() {
+	return CATEGORIES.map((cat) => ({
+		params: { slug: cat.slug },
+		props: { category: cat },
+	}));
+}
+
+const { category } = Astro.props;
+const posts = (
+	await getCollection('blog', ({ data }) => !data.draft && data.category === category.slug)
+).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title={`${category.label} — ${SITE_TITLE}`}
+			description={category.description}
+		/>
+	</head>
+	<body>
+		<Header />
+		<main class="wide">
+			<section class="cat-hero">
+				<p class="eyebrow">Category</p>
+				<h1>{category.label}</h1>
+				<p class="lede">{category.description}</p>
+			</section>
+
+			{posts.length === 0 ? (
+				<p class="empty">No posts in this category yet — check back soon.</p>
+			) : (
+				<div class="post-grid">
+					{posts.map((post) => (
+						<a href={`/blog/${post.id}/`} class="post-card">
+							{post.data.heroImage && (
+								<div class="post-image">
+									<Image src={post.data.heroImage} alt="" width={600} height={400} />
+								</div>
+							)}
+							<div class="post-copy">
+								<h4>{post.data.title}</h4>
+								<p class="post-desc">{post.data.description}</p>
+								<p class="post-meta">
+									<FormattedDate date={post.data.pubDate} />
+								</p>
+							</div>
+						</a>
+					))}
+				</div>
+			)}
+
+			{posts.length > 2 && <AdSlot label="Advertisement" />}
+		</main>
+		<Footer />
+
+		<style>
+			.cat-hero {
+				text-align: center;
+				padding: 3em 1em 2em;
+				max-width: 720px;
+				margin: 0 auto;
+			}
+			.cat-hero h1 {
+				font-size: 3rem;
+				font-weight: 300;
+				letter-spacing: -0.02em;
+				margin: 0.3em 0 0.3em;
+			}
+			.cat-hero .lede {
+				font-size: 1.1rem;
+				color: var(--ink-soft);
+				font-style: italic;
+			}
+			.empty {
+				text-align: center;
+				color: var(--muted);
+				padding: 3em 1em;
+			}
+			.post-grid {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr);
+				gap: 2.5em;
+				margin-top: 2em;
+			}
+			.post-card {
+				border-bottom: none;
+				color: var(--ink);
+				transition: transform 0.2s ease;
+			}
+			.post-card:hover { transform: translateY(-3px); color: var(--ink); }
+			.post-image img {
+				width: 100%;
+				aspect-ratio: 3/2;
+				object-fit: cover;
+				border-radius: 8px;
+			}
+			.post-copy { padding-top: 1em; }
+			.post-copy h4 {
+				font-size: 1.3rem;
+				margin: 0.2em 0 0.4em;
+				line-height: 1.25;
+			}
+			.post-desc {
+				font-size: 0.95rem;
+				color: var(--ink-soft);
+				margin-bottom: 0.5em;
+			}
+			.post-meta {
+				font-size: 0.8rem;
+				color: var(--muted);
+				margin: 0;
+			}
+			@media (max-width: 820px) {
+				.cat-hero h1 { font-size: 2.2rem; }
+				.post-grid { grid-template-columns: 1fr; }
+			}
+		</style>
+	</body>
+</html>

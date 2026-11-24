@@ -1,0 +1,103 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="About"
+			description="A note from Susan about why The Sunday Pages exists and what you'll find here."
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<article class="prose">
+				<p class="eyebrow centered">About</p>
+				<h1 class="centered">Hi, I'm Susan.</h1>
+				<p class="lede centered">
+					I started this site because I wanted one quiet place to write about the
+					things I'd otherwise text my sister at 10 p.m.
+				</p>
+				<hr />
+
+				<p>
+					I've spent the last several years running a medical aesthetics and wellness practice,
+					which means I've had the privilege of sitting across from hundreds of women asking
+					me the same quiet questions — about their skin, their hormones, their sleep, their
+					mornings, their marriages, their mirrors. Most of the answers aren't clinical. They're
+					personal. They're about what we try, what we stop doing, and what we go back to.
+				</p>
+
+				<p>
+					This isn't my business blog. It isn't a protocol. It's where I write the long version
+					of the things I say in short form: what I actually use, what I'd actually try, what
+					I've changed my mind about this year, and the small Sunday rituals that keep me
+					feeling like a person.
+				</p>
+
+				<h2>What you'll find here</h2>
+				<ul>
+					<li><strong>Wellness</strong> — hormones, habits, gentle daily care.</li>
+					<li><strong>Beauty</strong> — skincare, makeup, and the small rituals.</li>
+					<li><strong>Aesthetics</strong> — treatments, tweaks, and honest takes.</li>
+					<li><strong>Lifestyle</strong> — home, travel, food, and the in-between days.</li>
+				</ul>
+
+				<p class="muted">
+					<em>
+						This is my personal writing. If you're looking for my aesthetics and wellness
+						practice, that lives at <a href="#">Eden Aesthetics &amp; Wellness</a>.
+					</em>
+				</p>
+
+				<h2>A few things I believe</h2>
+				<p>
+					That the best version of you isn't a different one. That most products don't work
+					and the ones that do are usually boring. That rest counts as a treatment. That you
+					can care about how you look without apologizing for it. And that the quietest Sunday
+					is usually the most useful one.
+				</p>
+
+				<h2>A note on ads</h2>
+				<p>
+					You'll see a few ads around the site — they help keep this writing free and let me
+					keep doing it. They're served by Google and I don't hand-pick them, so if you ever
+					see one that doesn't feel right, please <a href="/contact/">tell me</a>.
+				</p>
+
+				<h2>Say hi</h2>
+				<p>
+					I read every message. You can write to me on the <a href="/contact/">contact page</a>
+					{' '}— tell me what you're curious about, what you want more of, or just that you
+					dropped by.
+				</p>
+
+				<p class="signoff">— Susan</p>
+			</article>
+		</main>
+		<Footer />
+
+		<style>
+			.lede {
+				font-family: var(--font-serif);
+				font-size: 1.4rem;
+				color: var(--ink-soft);
+				font-style: italic;
+				max-width: 600px;
+				margin: 0.5em auto 1em;
+			}
+			.signoff {
+				font-family: var(--font-serif);
+				font-size: 1.3rem;
+				font-style: italic;
+				color: var(--ink);
+				margin-top: 2em;
+			}
+		</style>
+	</body>
+</html>

@@ -1,0 +1,176 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import FormattedDate from '../components/FormattedDate.astro';
+import Header from '../components/Header.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { CATEGORIES, AUTHOR_NAME } from '../consts';
+
+type Props = CollectionEntry<'blog'>['data'] & { readingTime?: number };
+
+const { title, description, pubDate, updatedDate, heroImage, category, tags, readingTime } =
+	Astro.props;
+const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
+---
+
+<html lang="en">
+	<head>
+		<BaseHead
+			title={title}
+			description={description}
+			image={heroImage}
+			article={true}
+			pubDate={pubDate}
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<article>
+				<header class="post-header">
+					<a href={`/category/${category}/`} class="cat-link">
+						<span class={`tag ${category}`}>{categoryLabel}</span>
+					</a>
+					<h1>{title}</h1>
+					<p class="post-dek">{description}</p>
+					<div class="byline">
+						<span>By {AUTHOR_NAME}</span>
+						<span class="dot">·</span>
+						<FormattedDate date={pubDate} />
+						{readingTime && (
+							<>
+								<span class="dot">·</span>
+								<span>{readingTime} min read</span>
+							</>
+						)}
+					</div>
+					{updatedDate && (
+						<p class="updated">
+							<em>Last updated <FormattedDate date={updatedDate} /></em>
+						</p>
+					)}
+				</header>
+
+				{heroImage && (
+					<div class="hero-image">
+						<Image width={1200} height={700} src={heroImage} alt="" />
+					</div>
+				)}
+
+				<div class="prose">
+					<slot />
+				</div>
+
+				<AdSlot label="Advertisement" />
+
+				{tags && tags.length > 0 && (
+					<div class="post-tags">
+						{tags.map((t) => <span class="tag-outline">#{t}</span>)}
+					</div>
+				)}
+
+				<div class="post-signoff">
+					<p class="signoff">— {AUTHOR_NAME}</p>
+					<p class="back-link">
+						<a href="/blog/">← More posts</a>
+					</p>
+				</div>
+			</article>
+		</main>
+		<Footer />
+
+		<style>
+			article { max-width: 100%; }
+			.post-header {
+				max-width: 720px;
+				margin: 2em auto 2em;
+				padding: 0 1em;
+				text-align: center;
+			}
+			.post-header h1 {
+				font-size: 3rem;
+				font-weight: 300;
+				letter-spacing: -0.02em;
+				margin: 0.3em 0 0.5em;
+				line-height: 1.1;
+			}
+			.post-dek {
+				font-family: var(--font-serif);
+				font-size: 1.3rem;
+				font-style: italic;
+				color: var(--ink-soft);
+				margin: 0 auto 1.5em;
+				max-width: 600px;
+			}
+			.byline {
+				font-size: 0.85rem;
+				color: var(--muted);
+				letter-spacing: 0.04em;
+				text-transform: uppercase;
+			}
+			.byline .dot { margin: 0 0.5em; }
+			.updated {
+				margin-top: 0.8em;
+				font-size: 0.85rem;
+				color: var(--muted);
+			}
+			.cat-link { border-bottom: none; }
+
+			.hero-image {
+				max-width: var(--wide-width);
+				margin: 0 auto 3em;
+				padding: 0 1em;
+			}
+			.hero-image img {
+				display: block;
+				width: 100%;
+				height: auto;
+				margin: 0 auto;
+				border-radius: 12px;
+				box-shadow: var(--box-shadow);
+			}
+			.prose {
+				max-width: 680px;
+				margin: 0 auto;
+				padding: 0 1em;
+			}
+			.post-tags {
+				max-width: 680px;
+				margin: 2em auto 1em;
+				padding: 0 1em;
+				text-align: center;
+			}
+			.tag-outline {
+				display: inline-block;
+				margin: 0.3em;
+				padding: 0.25em 0.9em;
+				border: 1px solid var(--rule);
+				border-radius: 999px;
+				color: var(--muted);
+				font-size: 0.8rem;
+			}
+			.post-signoff {
+				max-width: 680px;
+				margin: 2em auto 3em;
+				padding: 0 1em;
+				text-align: center;
+			}
+			.signoff {
+				font-family: var(--font-serif);
+				font-size: 1.4rem;
+				font-style: italic;
+				color: var(--ink);
+			}
+			.back-link {
+				margin-top: 2em;
+				font-size: 0.95rem;
+			}
+			@media (max-width: 720px) {
+				.post-header h1 { font-size: 2.1rem; }
+				.post-dek { font-size: 1.1rem; }
+			}
+		</style>
+	</body>
+</html>
