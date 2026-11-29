@@ -2,7 +2,7 @@
 title: 'My Sunday reset (the one that actually works)'
 description: 'Not the optimized Pinterest version. The real one, with laundry and a slow coffee and a lot of saying no to things.'
 pubDate: 'Nov 2 2026'
-heroImage: '../../assets/blog-placeholder-4.jpg'
+heroImage: '../../assets/hero-sunday.jpg'
 category: 'lifestyle'
 tags: ['sunday', 'routines', 'slow-living', 'home', 'rest']
 ---

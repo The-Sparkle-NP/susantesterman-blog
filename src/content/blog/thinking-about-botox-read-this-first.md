@@ -2,7 +2,7 @@
 title: 'Thinking about Botox? Read this first.'
 description: 'The things I tell my friends — the honest version, not the brochure version.'
 pubDate: 'Nov 9 2026'
-heroImage: '../../assets/blog-placeholder-3.jpg'
+heroImage: '../../assets/hero-botox.jpg'
 category: 'aesthetics'
 tags: ['botox', 'injectables', 'first-time', 'aesthetics', 'honest']
 ---
