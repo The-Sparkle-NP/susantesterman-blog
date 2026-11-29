@@ -4,29 +4,32 @@
  */
 
 :root {
-	/* Colors */
-	--cream: #faf6f0;
-	--cream-deep: #f3ece0;
+	/* Colors — aligned to Sparkle Pinterest palette: cream + burgundy + forest */
+	--cream: #f5eee2;
+	--cream-deep: #eaddc8;
 	--ink: #2a2420;
 	--ink-soft: #5a4e46;
 	--muted: #8b7e70;
-	--rule: #e8dfd1;
-	--accent: #c47e6f;        /* dusty rose */
-	--accent-dark: #9f5a4c;
+	--rule: #e3d6c2;
+	--accent: #8e2b32;        /* burgundy — primary editorial accent */
+	--accent-dark: #6e1f24;
+	--accent-soft: #c47e6f;   /* dusty rose kept as secondary */
 	--sage: #8a9a7b;
-	--sage-dark: #5f6f54;
+	--sage-dark: #2f4a37;     /* forest — secondary accent */
+	--gold: #b89968;
 
 	/* Legacy template variables (still referenced in a few places) */
 	--black: 42, 36, 32;
 	--gray: 139, 126, 112;
-	--gray-light: 232, 223, 209;
+	--gray-light: 227, 214, 194;
 	--gray-dark: 42, 36, 32;
-	--gray-gradient: rgba(232, 223, 209, 40%), var(--cream);
+	--gray-gradient: rgba(227, 214, 194, 40%), var(--cream);
 	--box-shadow:
 		0 2px 10px rgba(42, 36, 32, 0.06),
 		0 12px 36px rgba(42, 36, 32, 0.08);
 
 	/* Type */
+	--font-display: 'Instrument Serif', 'Fraunces', 'Playfair Display', Georgia, serif;
 	--font-serif: 'Fraunces', 'Playfair Display', Georgia, 'Times New Roman', serif;
 	--font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
