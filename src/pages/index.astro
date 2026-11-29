@@ -162,8 +162,8 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 
 			.home-grid {
 				display: grid;
-				grid-template-columns: minmax(0, 1fr) 320px;
-				gap: 2.5em;
+				grid-template-columns: minmax(0, 1fr) 300px;
+				gap: 2em;
 			}
 			.home-main { min-width: 0; }
 			.home-sidebar {
@@ -397,7 +397,7 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 			.rail-cat-aesthetics { background: #eee4d7; }
 			.rail-cat-lifestyle { background: #ede8e0; }
 
-			@media (max-width: 960px) {
+			@media (max-width: 760px) {
 				.home-grid { grid-template-columns: 1fr; }
 				.home-sidebar { order: 2; }
 			}
