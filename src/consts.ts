@@ -25,11 +25,19 @@ export const ADSENSE_PUBLISHER_ID = '';
 export const GA_MEASUREMENT_ID = '';
 
 // The categories shown in the nav and used in post frontmatter.
+// Labels are Pinterest-search phrases, slugs stay unchanged (don't break URLs).
 export const CATEGORIES = [
-	{ slug: 'wellness', label: 'Wellness', description: 'Habits, hormones, and quiet daily care.' },
-	{ slug: 'beauty', label: 'Beauty', description: 'Skincare, makeup, and the small rituals.' },
-	{ slug: 'aesthetics', label: 'Aesthetics', description: 'Treatments, tweaks, and the honest take.' },
-	{ slug: 'lifestyle', label: 'Lifestyle', description: 'Home, travel, food, and the in-between days.' },
+	{ slug: 'wellness', label: 'Perimenopause', description: 'What your 30s and 40s actually feel like.' },
+	{ slug: 'beauty', label: 'Skincare 40+', description: 'Honest routines, no $400 serums.' },
+	{ slug: 'aesthetics', label: 'Botox + fillers', description: 'The injector take, no brochure voice.' },
+	{ slug: 'lifestyle', label: 'Honest wellness', description: 'The quiet daily stuff that actually works.' },
 ] as const;
+
+// Creator-handle social links (sidebar icons on homepage).
+export const SOCIALS = {
+	instagram: 'https://instagram.com/the.sparkle.np',
+	pinterest: 'https://pinterest.com/thesparklenp',
+	tiktok: 'https://tiktok.com/@susanlynn21',
+} as const;
 
 export type CategorySlug = (typeof CATEGORIES)[number]['slug'];

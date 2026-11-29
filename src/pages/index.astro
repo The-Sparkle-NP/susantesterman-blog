@@ -6,7 +6,7 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { SITE_DESCRIPTION, SITE_TITLE, AUTHOR_NAME, BRAND_MONOGRAM, CATEGORIES } from '../consts';
+import { SITE_DESCRIPTION, SITE_TITLE, AUTHOR_NAME, BRAND_MONOGRAM, CATEGORIES, SOCIALS } from '../consts';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
@@ -89,9 +89,24 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 							skincare, and feeling like yourself in your 40s.
 						</p>
 						<p class="about-handle">the sparkle np · Kansas City</p>
+						<div class="about-socials">
+							<a href={SOCIALS.instagram} aria-label="Instagram" target="_blank" rel="noopener">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+									<path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.9.9 1.4.2.5.4 1.1.4 2.2.1 1.3.1 1.6.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.9.7-1.4.9-.5.2-1.1.4-2.2.4-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.9-.9-1.4-.2-.5-.4-1.1-.4-2.2-.1-1.3-.1-1.6-.1-4.9s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.9-.7 1.4-.9.5-.2 1.1-.4 2.2-.4 1.3-.1 1.6-.1 4.9-.1zm0 2.2c-3.2 0-3.6 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.2.8-.4.4-.6.8-.8 1.2-.2.4-.4 1-.4 2.1-.1 1.2-.1 1.6-.1 4.8s0 3.6.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.2.4.4.8.6 1.2.8.4.2 1 .4 2.1.4 1.2.1 1.6.1 4.8.1s3.6 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.2-.8.4-.4.6-.8.8-1.2.2-.4.4-1 .4-2.1.1-1.2.1-1.6.1-4.8s0-3.6-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.2-.4-.4-.8-.6-1.2-.8-.4-.2-1-.4-2.1-.4-1.2-.1-1.6-.1-4.8-.1zm0 3.7a4 4 0 110 8 4 4 0 010-8zm0 1.9a2.1 2.1 0 100 4.2 2.1 2.1 0 000-4.2zm4.4-2.2a.9.9 0 11-1.8 0 .9.9 0 011.8 0z"/>
+								</svg>
+							</a>
+							<a href={SOCIALS.pinterest} aria-label="Pinterest" target="_blank" rel="noopener">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+									<path d="M12 2a10 10 0 00-3.6 19.3c0-.8-.1-2 .1-2.8.1-.7 1-4.5 1-4.5s-.3-.5-.3-1.3c0-1.2.7-2.1 1.6-2.1.8 0 1.1.6 1.1 1.3 0 .8-.5 2-.8 3.1-.2.9.5 1.7 1.4 1.7 1.7 0 3-1.8 3-4.3 0-2.3-1.6-3.9-4-3.9-2.7 0-4.3 2-4.3 4.1 0 .8.3 1.7.7 2.2.1.1.1.2.1.3l-.3 1.1c-.1.2-.2.3-.4.2-1.4-.6-2.2-2.6-2.2-4.2 0-3.4 2.5-6.6 7.1-6.6 3.7 0 6.6 2.7 6.6 6.2 0 3.7-2.3 6.7-5.6 6.7-1.1 0-2.1-.6-2.5-1.3l-.7 2.6c-.2.9-.9 2-1.3 2.7A10 10 0 1012 2z"/>
+								</svg>
+							</a>
+							<a href={SOCIALS.tiktok} aria-label="TikTok" target="_blank" rel="noopener">
+								<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+									<path d="M19.3 6.8a5 5 0 01-3.6-1.4A4.9 4.9 0 0114.4 2h-3.2v13.3a2.6 2.6 0 11-1.8-2.5V9.5a5.9 5.9 0 103.9 5.5l.1-7.3a8.1 8.1 0 005.9 2.3V6.8z"/>
+								</svg>
+							</a>
+						</div>
 					</section>
-
-					<AdSlot label="Sponsor" />
 
 					{newAndNow.length > 0 && (
 						<section class="now">
@@ -301,7 +316,29 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 				color: var(--muted);
 				letter-spacing: 0.08em;
 				text-transform: lowercase;
-				margin: 0;
+				margin: 0 0 0.9em;
+			}
+			.about-socials {
+				display: flex;
+				justify-content: center;
+				gap: 0.8em;
+				padding-top: 0.6em;
+				border-top: 1px solid var(--rule);
+			}
+			.about-socials a {
+				color: var(--ink-soft);
+				border-bottom: none;
+				display: inline-flex;
+				align-items: center;
+				justify-content: center;
+				width: 32px;
+				height: 32px;
+				border-radius: 50%;
+				transition: color 0.15s ease, background 0.15s ease;
+			}
+			.about-socials a:hover {
+				color: var(--accent);
+				background: var(--cream);
 			}
 
 			/* --- Sidebar: Shared rail title --- */
