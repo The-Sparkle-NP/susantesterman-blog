@@ -177,8 +177,9 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 		<style>
 			/* --- Portrait hero (Mosconi pattern) --- */
 			.portrait-hero {
-				background: var(--cream-deep);
-				border-bottom: 1px solid var(--rule);
+				background: #2a2420;
+				color: var(--cream);
+				border-bottom: 1px solid rgba(245, 238, 226, 0.08);
 			}
 			.portrait-hero-inner {
 				max-width: var(--wide-width);
@@ -187,34 +188,36 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 				display: grid;
 				grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
 				gap: 3em;
-				align-items: center;
-				min-height: 520px;
+				align-items: stretch;
+				min-height: 560px;
 			}
 			.portrait-side {
 				align-self: stretch;
 				display: flex;
 				align-items: flex-end;
 				justify-content: center;
-				padding-top: 1em;
 			}
 			.portrait-side img {
 				width: 100%;
-				max-width: 420px;
+				max-width: 460px;
 				height: auto;
-				max-height: 540px;
+				max-height: 560px;
 				object-fit: cover;
-				object-position: center 15%;
-				border-radius: 4px;
+				object-position: center 10%;
+				display: block;
 			}
 			.portrait-copy {
-				padding: 2em 0;
+				padding: 3em 0;
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
 			}
 			.hero-eyebrow {
 				font-family: var(--font-sans);
 				font-size: 0.78rem;
 				letter-spacing: 0.22em;
 				text-transform: uppercase;
-				color: var(--accent);
+				color: #e8a7a7;
 				margin: 0 0 0.6em;
 				font-weight: 500;
 			}
@@ -225,17 +228,17 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 				letter-spacing: -0.015em;
 				margin: 0 0 0.4em;
 				font-weight: 400;
-				color: var(--ink);
+				color: var(--cream);
 			}
 			.hero-h1 em {
 				font-style: italic;
-				color: var(--accent);
+				color: #e8a7a7;
 			}
 			.hero-sub {
 				font-family: var(--font-serif);
 				font-size: 1.15rem;
 				font-style: italic;
-				color: var(--ink-soft);
+				color: rgba(245, 238, 226, 0.78);
 				margin: 0 0 1.5em;
 				max-width: 480px;
 				line-height: 1.45;
@@ -251,25 +254,25 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 				padding: 0.45em 1em;
 				border-radius: 999px;
 				font-size: 0.82rem;
-				color: var(--ink);
+				color: var(--cream);
 				border-bottom: none;
-				background: var(--cream);
-				border: 1px solid var(--rule);
-				transition: background 0.15s ease, color 0.15s ease;
+				background: transparent;
+				border: 1px solid rgba(245, 238, 226, 0.3);
+				transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 			}
 			.hero-pill:hover {
-				background: var(--accent);
-				color: var(--cream);
-				border-color: var(--accent);
+				background: var(--cream);
+				color: var(--ink);
+				border-color: var(--cream);
 			}
 			.hero-trust {
 				font-size: 0.78rem;
 				letter-spacing: 0.08em;
 				text-transform: uppercase;
-				color: var(--muted);
+				color: rgba(245, 238, 226, 0.55);
 				margin: 0;
 				padding-top: 1em;
-				border-top: 1px solid var(--rule);
+				border-top: 1px solid rgba(245, 238, 226, 0.15);
 				max-width: 480px;
 			}
 
