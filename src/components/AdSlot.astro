@@ -35,23 +35,30 @@ const {
 const liveMode = Boolean(ADSENSE_PUBLISHER_ID && slot);
 ---
 
-{liveMode && (
-	<aside class="ad-slot" aria-label={label}>
-		<span class="ad-label">{label}</span>
-		<ins
-			class="adsbygoogle"
-			style={style}
-			data-ad-client={ADSENSE_PUBLISHER_ID}
-			data-ad-slot={slot}
-			data-ad-format={format}
-			data-ad-layout-key={layoutKey}
-			data-full-width-responsive={responsive ? 'true' : 'false'}
-		/>
-		<script is:inline>
-			(adsbygoogle = window.adsbygoogle || []).push({});
-		</script>
-	</aside>
-)}
+<aside class="ad-slot" aria-label={label}>
+	<span class="ad-label">{label}</span>
+	{
+		liveMode ? (
+			<ins
+				class="adsbygoogle"
+				style={style}
+				data-ad-client={ADSENSE_PUBLISHER_ID}
+				data-ad-slot={slot}
+				data-ad-format={format}
+				data-ad-layout-key={layoutKey}
+				data-full-width-responsive={responsive ? 'true' : 'false'}
+			/>
+			<script is:inline>
+				(adsbygoogle = window.adsbygoogle || []).push({});
+			</script>
+		) : (
+			<div class="ad-placeholder">
+				<span>Sponsor space</span>
+				<span class="ad-note">Live once AdSense is approved</span>
+			</div>
+		)
+	}
+</aside>
 
 <style>
 	.ad-slot {
@@ -69,14 +76,24 @@ const liveMode = Boolean(ADSENSE_PUBLISHER_ID && slot);
 	}
 	.ad-placeholder {
 		display: flex;
+		flex-direction: column;
 		align-items: center;
 		justify-content: center;
-		min-height: 90px;
+		gap: 0.3em;
+		min-height: 220px;
 		border: 1px dashed var(--rule);
 		border-radius: 8px;
 		color: var(--muted);
-		font-size: 0.85rem;
+		font-size: 0.9rem;
 		background: var(--cream-deep);
+		padding: 1em;
+	}
+	.ad-note {
+		font-size: 0.72rem;
+		letter-spacing: 0.06em;
+		text-transform: uppercase;
+		color: var(--muted);
+		opacity: 0.7;
 	}
 	.adsbygoogle {
 		display: block;
