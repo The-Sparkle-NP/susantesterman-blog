@@ -4,6 +4,7 @@ description: 'Not the aspirational ten-step kind. The six products I actually us
 pubDate: 'Nov 16 2026'
 heroImage: '../../assets/hero-skincare.jpg'
 category: 'beauty'
+draft: true
 tags: ['skincare', 'routine', 'retinol', 'sunscreen', 'honest']
 ---
 

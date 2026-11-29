@@ -4,6 +4,7 @@ description: 'What I wish someone had told me at 35 — before perimenopause arr
 pubDate: 'Nov 23 2026'
 heroImage: '../../assets/hero-hormones.jpg'
 category: 'wellness'
+draft: true
 tags: ['hormones', 'perimenopause', 'women', 'thirties']
 featured: true
 ---

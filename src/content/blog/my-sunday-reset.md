@@ -4,6 +4,7 @@ description: 'Not the optimized Pinterest version. The real one, with laundry an
 pubDate: 'Nov 2 2026'
 heroImage: '../../assets/hero-sunday.jpg'
 category: 'lifestyle'
+draft: true
 tags: ['sunday', 'routines', 'slow-living', 'home', 'rest']
 ---
 
