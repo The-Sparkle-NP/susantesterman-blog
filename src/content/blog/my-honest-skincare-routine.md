@@ -2,7 +2,7 @@
 title: 'My honest skincare routine (at 39, after doing everything wrong)'
 description: 'Not the aspirational ten-step kind. The six products I actually use, why I use them, and the three I stopped bothering with.'
 pubDate: 'Nov 16 2026'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+heroImage: '../../assets/hero-skincare.jpg'
 category: 'beauty'
 tags: ['skincare', 'routine', 'retinol', 'sunscreen', 'honest']
 ---

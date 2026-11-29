@@ -2,7 +2,7 @@
 title: 'The hormones conversation no one had with me'
 description: 'What I wish someone had told me at 35 — before perimenopause arrived in my inbox with no warning.'
 pubDate: 'Nov 23 2026'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+heroImage: '../../assets/hero-hormones.jpg'
 category: 'wellness'
 tags: ['hormones', 'perimenopause', 'women', 'thirties']
 featured: true
