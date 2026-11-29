@@ -2,10 +2,10 @@
 
 export const SITE_TITLE = 'Susan Testerman';
 export const SITE_DESCRIPTION =
-	'Susan Testerman on health, wellness, aesthetics, beauty, and lifestyle — a quiet journal written one Sunday at a time.';
+	'Perimenopause, skincare, and honest wellness for women 40+ from a Nurse Practitioner in Kansas City.';
 
 // Short tagline used on the homepage hero.
-export const SITE_TAGLINE = 'Slow reads for well-lived weeks.';
+export const SITE_TAGLINE = 'Perimenopause. Skincare. Honest wellness.';
 
 // The author's name shown in the footer and post bylines.
 export const AUTHOR_NAME = 'Susan Testerman';
