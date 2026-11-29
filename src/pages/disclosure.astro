@@ -1,0 +1,101 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+
+const lastUpdated = 'November 29, 2026';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<BaseHead
+			title="Disclosure"
+			description={`FTC affiliate, advertising, and editorial disclosures for ${SITE_TITLE}.`}
+		/>
+	</head>
+	<body>
+		<Header />
+		<main>
+			<article class="prose">
+				<p class="eyebrow">Disclosure</p>
+				<h1>Affiliate & editorial disclosure</h1>
+				<p class="muted"><em>Last updated: {lastUpdated}</em></p>
+				<hr />
+
+				<p>
+					I want to be straight with you about how this site makes money, because
+					you deserve to know when a recommendation has a dollar attached to it.
+				</p>
+
+				<h2>Affiliate links (Amazon, ShopMy, and others)</h2>
+				<p>
+					Some of the products I mention on this site are linked through affiliate
+					programs — most often <strong>Amazon Associates</strong> and
+					<strong>ShopMy</strong>. If you click one of those links and buy
+					something, I may earn a small commission. The price you pay is the same
+					either way.
+				</p>
+				<p>
+					<em>
+						As an Amazon Associate I earn from qualifying purchases.
+					</em>
+				</p>
+				<p>
+					I only link to products I actually use, have personally tried in my
+					clinical work, or would send a friend to. If I stop using something, I
+					take the link down. I do not accept payment to add a positive mention of
+					a product I haven't tried.
+				</p>
+
+				<h2>Sponsored posts & gifted products</h2>
+				<p>
+					If a post is sponsored, or if a product was sent to me for free to
+					consider, that will be stated at the top of the post in plain English —
+					not buried in small print. Gifted does not mean recommended; I only
+					write about gifted items when I actually like them.
+				</p>
+
+				<h2>Display advertising</h2>
+				<p>
+					Some pages on this site display ads served by Google AdSense (once
+					approved). I do not hand-pick those ads. If you see one that feels
+					wrong, please <a href="/contact/">tell me</a> and I'll do my best to
+					block the advertiser.
+				</p>
+
+				<h2>Not medical advice</h2>
+				<p>
+					I am a Nurse Practitioner, and I share my clinical perspective here —
+					but what you read on this site is personal writing and general wellness
+					commentary, not individualized medical advice. Nothing here replaces a
+					visit with a qualified healthcare provider who knows your history. Do
+					not start, stop, or change a medication, supplement, or treatment based
+					on something you read on a blog. Including this one.
+				</p>
+
+				<h2>Why disclose</h2>
+				<p>
+					The FTC requires honest disclosure of material connections between
+					writers and brands. More importantly, I write for women who are tired
+					of being sold to in ways that pretend not to be sales. If I ever slip
+					up and you catch it, please <a href="/contact/">tell me</a>.
+				</p>
+
+				<p class="signoff">— Susan</p>
+			</article>
+		</main>
+		<Footer />
+
+		<style>
+			.signoff {
+				font-family: var(--font-serif);
+				font-size: 1.3rem;
+				font-style: italic;
+				color: var(--ink);
+				margin-top: 2em;
+			}
+		</style>
+	</body>
+</html>

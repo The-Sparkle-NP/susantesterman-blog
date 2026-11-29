@@ -13,6 +13,10 @@ export const AUTHOR_NAME = 'Susan Testerman';
 // Monogram shown in the header/footer brand circle.
 export const BRAND_MONOGRAM = 'ST';
 
+// Creator-handle subtitle shown under the site title in the header.
+// Keeps continuity for Pinterest/IG visitors arriving from @the.sparkle.np.
+export const BRAND_HANDLE = 'the sparkle np';
+
 // Google AdSense publisher ID. Looks like "ca-pub-1234567890123456".
 // Leave as an empty string until you're approved — the ad script won't load.
 export const ADSENSE_PUBLISHER_ID = '';
