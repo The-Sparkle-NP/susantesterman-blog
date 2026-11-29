@@ -35,29 +35,23 @@ const {
 const liveMode = Boolean(ADSENSE_PUBLISHER_ID && slot);
 ---
 
-<aside class="ad-slot" aria-label={label}>
-	<span class="ad-label">{label}</span>
-	{
-		liveMode ? (
-			<ins
-				class="adsbygoogle"
-				style={style}
-				data-ad-client={ADSENSE_PUBLISHER_ID}
-				data-ad-slot={slot}
-				data-ad-format={format}
-				data-ad-layout-key={layoutKey}
-				data-full-width-responsive={responsive ? 'true' : 'false'}
-			/>
-			<script is:inline>
-				(adsbygoogle = window.adsbygoogle || []).push({});
-			</script>
-		) : (
-			<div class="ad-placeholder">
-				<span>Ad space — live once AdSense is approved</span>
-			</div>
-		)
-	}
-</aside>
+{liveMode && (
+	<aside class="ad-slot" aria-label={label}>
+		<span class="ad-label">{label}</span>
+		<ins
+			class="adsbygoogle"
+			style={style}
+			data-ad-client={ADSENSE_PUBLISHER_ID}
+			data-ad-slot={slot}
+			data-ad-format={format}
+			data-ad-layout-key={layoutKey}
+			data-full-width-responsive={responsive ? 'true' : 'false'}
+		/>
+		<script is:inline>
+			(adsbygoogle = window.adsbygoogle || []).push({});
+		</script>
+	</aside>
+)}
 
 <style>
 	.ad-slot {
