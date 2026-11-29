@@ -1,52 +1,59 @@
 ---
 title: 'The hormones conversation no one had with me'
-description: 'What I wish someone had told me at 35 — before perimenopause arrived in my inbox with no warning.'
+description: 'What I wish someone had told me at 35, before perimenopause showed up with no warning.'
 pubDate: 'Nov 23 2026'
 heroImage: '../../assets/hero-hormones.jpg'
 category: 'wellness'
-draft: true
 tags: ['hormones', 'perimenopause', 'women', 'thirties']
 featured: true
 ---
 
-I was 36 the first time a patient of mine — a bright, healthy, athletic woman in her early forties — sat across from me and quietly cried. She wasn't crying about her skin, which was the reason she booked the appointment. She was crying because she hadn't slept through the night in a year and her husband had suggested, gently, that maybe she needed to "see someone." She had already seen three someones. None of them mentioned her hormones.
+Perimenopause can start in your late 30s. Most women are told they're 'too young.'
 
-I've thought about that conversation a lot since.
+I'm a Nurse Practitioner. I see women almost every week who have spent a year or two being told their labs are "normal." They haven't slept through the night. They have cried in the car on the way home from work. One of them told me recently, in a flat voice, "I thought I was becoming a bad person." None of that was in her head.
 
-## What I wish someone had told me
+Nobody warned us puberty had a sequel.
 
-The first thing is that perimenopause doesn't start when you think it does. It is not a thing that happens at 51, the week before your period stops. For many women it begins somewhere in the mid-thirties — a fog in the second half of the cycle, a bad sleep week after ovulation, a flash of rage at the dishwasher, a sudden inability to drink two glasses of wine without regretting it on Tuesday.
+Here's what I wish someone had told me at 35.
 
-The second thing is that it is almost never caught by a standard panel. A one-time blood draw at 8 a.m. on a random Wednesday tells you very little about a system that oscillates across a month and a decade. You can have "normal" labs and feel like a stranger in your own body. Both things can be true.
+## Perimenopause doesn't start when you think
 
-The third thing — and this is the part I most wish I'd known — is that the goal isn't to fix anything. It's to listen.
+It doesn't start the week before your period stops. For most women it starts somewhere in the mid-to-late 30s.
 
-## What listening looks like
+Here's what it actually looks like when it's starting. The second half of your cycle gets foggier. You stop sleeping as well the week after ovulation. Two glasses of wine on a Tuesday now wreck you on Wednesday for no reason. You snap at your husband about how he loads the dishwasher.
 
-Listening is tracking your cycle for ninety days. Just writing it down. When your period starts, when it ends, when you feel like yourself, when you don't, when you sleep, when you cry, when you snap. You don't need an app with notifications. A notebook is fine.
+Progesterone goes first, not estrogen. That's the piece most providers miss. A one-time blood draw at 8 a.m. on a random Wednesday tells you almost nothing about a system that swings across a whole month and a whole decade. You can have "normal" labs and feel like a stranger in your own body. Both things can be true.
 
-Listening is noticing which weeks of the month you do your best work. Mine are week one and week two. In week three I write less and walk more. Week four I do laundry and nothing hard. I used to think this made me unprofessional. Now I think it makes me a human being with a nervous system.
+## Why you get mean in November
 
-Listening is paying attention to what you crave. In the second half of my cycle my body wants protein and salt and a sweater. In the first half it wants fruit and iced coffee and a walk. I try to let it have what it asks for instead of applying one wellness protocol across all 28 days.
+Women in perimenopause are two to four times more likely to deal with depression. Less daylight plus swinging estrogen is a rough combination. That's not you being dramatic. That's actual physiology.
+
+If you're one chewing sound away from a felony the week before your period, that is also a symptom. You are not a bad person.
+
+What helps, in order:
+
+1. Morning light every day.
+2. Check your vitamin D levels.
+3. If this happens every year, bring it up to your provider.
 
 ## The small things that moved the needle for me
 
-I don't love the way the internet talks about hormones, honestly. It's either doom ("you are collapsing") or cure ("here is a $400 supplement that will fix everything"). In between, there's a quieter set of practices that actually do something.
+I don't love the way the internet talks about hormones. It is either doom (you are collapsing) or cure (here is a $400 supplement that will fix everything). Nothing will fix everything. These are the boring things that actually worked for me.
 
-Protein at breakfast. Not a smoothie. Actual protein, before 10 a.m., every day. This one is unfashionable and it's the single biggest thing that stabilized my afternoons.
+**Protein at breakfast.** Not a smoothie. Actual protein, before 10 a.m., every day. Unfashionable. Also the single biggest thing that stabilized my afternoons.
 
-Strength training, twice a week, for 25 minutes. Not for the aesthetic of it (though that's nice), but because muscle is an endocrine organ and losing it in your forties is not a passive event. You have to show up for it.
+**Strength training, twice a week.** 25 minutes. Muscle is an endocrine organ. Losing it in your 40s is not a passive event.
 
-Sleep protected like a medical appointment. Dark room. No phone past 9 p.m. in the second half of my cycle, because I have learned that I pick fights with my husband on Instagram comment sections when I'm two days from my period. This is not a personality trait. It is a cycle.
+**Sleep protected like a medical appointment.** Dark room. No phone past 9 p.m. in the second half of my cycle, because I've learned I pick fights on Instagram comment sections when I'm two days from my period. That's not a personality trait. That's a cycle.
 
-Caffeine capped at one real cup, before noon. I am sorry.
+**Caffeine capped at one real cup, before noon.** I know. I am sorry.
 
-Magnesium at night. Nothing dramatic — just the glycinate kind, with dinner. It doesn't knock me out. It softens the edges of the day.
+**Magnesium glycinate at night.** Nothing dramatic. It softens the edges of the day.
 
-## What I don't know
+## What I don't know yet
 
-I don't know, honestly, whether I'll need hormone therapy at some point. I probably will. A lot of the smartest women I know have landed there, and a lot of the research is more encouraging than it was fifteen years ago. When I do, I'll write about it. Until then I'm doing what I wish someone had modeled for me in my thirties — which is paying attention, out loud, without shame.
+I don't know whether I'll need hormone therapy at some point. I probably will. A lot of the smartest women I know have landed there, and the research is more encouraging than it was fifteen years ago. When I do, I'll write about it.
 
-If you're reading this and you have the quiet suspicion that something is off and nobody's listening to you — you're not imagining it. Go find somebody who will. There are more of them now than there used to be.
+Just know that if you have the quiet suspicion that something is off and nobody is listening to you, you're not imagining it. Go find someone who will. There are more of us now than there used to be.
 
-And if you're in Kansas City, please come see me. That's who I am, that's what I do, and some days it feels like the most important part of my job.
+And if you're in Kansas City, this is what I do all day. [Come in and we'll look at your labs together.](https://edenwellnesskc.com)
