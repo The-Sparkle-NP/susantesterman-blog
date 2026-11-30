@@ -6,7 +6,7 @@ import Footer from '../components/Footer.astro';
 import FormattedDate from '../components/FormattedDate.astro';
 import Header from '../components/Header.astro';
 import AdSlot from '../components/AdSlot.astro';
-import { SITE_DESCRIPTION, SITE_TITLE, AUTHOR_NAME, CATEGORIES, SOCIALS } from '../consts';
+import { SITE_DESCRIPTION, SITE_TITLE, SITE_TAGLINE, SITE_POSITIONING, AUTHOR_NAME, CATEGORIES, SOCIALS } from '../consts';
 import susanHeadshot from '../assets/susan-headshot.png';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
@@ -31,8 +31,8 @@ const recent = posts.filter((p) => p.id !== featured?.id).slice(0, 12);
 					<Image src={susanHeadshot} alt="Susan Testerman, Nurse Practitioner" width={900} height={1200} />
 				</div>
 				<div class="portrait-copy">
-					<p class="hero-eyebrow">Women's health, unfiltered</p>
-					<h1 class="hero-h1">Perimenopause, <em>honestly.</em></h1>
+					<p class="hero-eyebrow">{SITE_POSITIONING}</p>
+					<h1 class="hero-h1">Nobody <em>warned</em> us.</h1>
 					<p class="hero-sub">
 						Honest writing about hormones, skin, and what nobody told us about our 40s.
 					</p>

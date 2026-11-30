@@ -2,10 +2,12 @@
 
 export const SITE_TITLE = 'Susan Testerman';
 export const SITE_DESCRIPTION =
-	'Perimenopause, skincare, and honest wellness for women 40+ from a Nurse Practitioner in Kansas City.';
+	'Nobody warned us. Women\'s health, unfiltered — hormones, skincare, and honest wellness from a Nurse Practitioner in Kansas City.';
 
-// Short tagline used on the homepage hero.
-export const SITE_TAGLINE = 'Perimenopause. Skincare. Honest wellness.';
+// Primary brand tagline — short, in Susan's voice, scales beyond perimenopause.
+export const SITE_TAGLINE = 'Nobody warned us.';
+// Longer authority line used as eyebrow / About intro.
+export const SITE_POSITIONING = 'Women\'s health, unfiltered.';
 
 // The author's name shown in the footer and post bylines.
 export const AUTHOR_NAME = 'Susan Testerman';
