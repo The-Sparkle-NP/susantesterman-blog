@@ -10,7 +10,7 @@ tags: ['skincare', 'routine', 'retinol', 'sunscreen', 'perimenopause']
 
 Hey. Before you buy one more serum, just know that in many cases, this isn't a skincare problem. It's a hormone change.
 
-I'm a Nurse Practitioner. Most weeks a woman comes in who has tried four new routines and still doesn't know what's wrong with her skin. It's drier. Thinner. One of them told me she'd spent six hundred dollars at Sephora in three months and her skin looked worse.
+I'm a Nurse Practitioner. Women come in almost every week who have tried four new routines and still don't know what's wrong with their skin. It feels drier. Thinner. One of them told me recently she'd spent six hundred dollars at Sephora in three months and her skin looked worse.
 
 Nothing was wrong with her. Her hormones were changing.
 
