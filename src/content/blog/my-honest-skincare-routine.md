@@ -1,5 +1,5 @@
 ---
-title: 'The 5 skincare products I''d buy again at 39'
+title: 'My 5 favorite skincare products at 39'
 description: 'Before you buy one more serum, just know that in many cases it isn''t your skincare.'
 pubDate: 'Nov 16 2026'
 heroImage: '../../assets/hero-skincare.jpg'
