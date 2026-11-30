@@ -6,6 +6,7 @@ heroImage: '../../assets/hero-skincare.jpg'
 category: 'beauty'
 draft: false
 tags: ['skincare', 'routine', 'retinol', 'sunscreen', 'perimenopause']
+pinterestUrl: 'https://pin.it/2zrg10Trz'
 ---
 
 Hey. Before you buy one more serum, just know that in many cases, this isn't a skincare problem. It's a hormone change.
