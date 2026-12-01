@@ -25,7 +25,7 @@ Three different hormones, all misbehaving at slightly different times.
 
 I'll spare you the nine months of trial and error. These five are the ones I'd buy again.
 
-**Magnesium glycinate, an hour before bed.** Glycinate, specifically. Not oxide — that's a stool softener. Glycinate crosses into your brain and calms the nervous system. 200 mg to start, 400 mg if you need more. This is the single supplement I'd tell every woman over 35 to try first. I take the [Pure Encapsulations Magnesium Glycinate](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=) from my Fullscripts dispensary — same brand I keep my patients on.
+**Magnesium glycinate, an hour before bed.** Glycinate, specifically. Not oxide — that's a stool softener. Glycinate crosses into your brain and calms the nervous system. This is the single supplement I'd tell every woman over 35 to try first. I take two capsules of [Pure Encapsulations Magnesium Glycinate 120 mg](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=) at night — 240 mg, which is the dose that moved the needle for me. If you're new to it, start with one and work up. I get mine through my Fullscripts dispensary; patients get the practitioner discount when they order through my store.
 
 **Lemme Sleep gummies.** Magnesium, L-theanine, and a low dose of melatonin. I'm picky about melatonin for women our age — most store-bought gummies are ten times the dose you actually need and can throw off your cycle. [Lemme Sleep](https://www.amazon.com/s?k=lemme+sleep+gummies&tag=edenwellnessk-20) is dosed sanely and tastes like candy. I keep them on my nightstand for the nights I know are going to be short.
 
