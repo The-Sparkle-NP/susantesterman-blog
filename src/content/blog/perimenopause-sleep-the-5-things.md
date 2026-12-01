@@ -6,6 +6,7 @@ heroImage: '../../assets/hero-perimenopause-sleep.jpg'
 category: 'wellness'
 tags: ['sleep', 'perimenopause', 'magnesium', 'testosterone', 'hormones']
 featured: false
+pinterestUrl: 'https://www.pinterest.com/pin/267823509088066115/'
 ---
 
 Sleep is often the first thing to shift in perimenopause, and the pattern is specific. Falling asleep is usually fine. You wake somewhere between 2 and 4 a.m. and can't get back to sleep. Within a few months you're running on four or five hours a night and can't figure out why.
