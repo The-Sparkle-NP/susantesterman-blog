@@ -19,7 +19,7 @@ Testosterone declines at the same time, and it's rarely checked in women. Low te
 
 Estrogen then begins to swing, which affects body temperature at night. Even a mild internal flush is enough to pull you out of deep sleep without fully waking you.
 
-These hormones shift across a full cycle, not within a single point in time. A snapshot lab almost never catches the pattern, which is why so many women are told their labs look "normal" when they clearly aren't feeling that way.
+These hormones fluctuate over time. A snapshot lab almost never catches the pattern, which is why so many women are told their labs look "normal" when they clearly aren't feeling that way.
 
 ## The 5 things I actually use at night
 
