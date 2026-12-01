@@ -2,6 +2,7 @@
 title: 'Perimenopause sleep: the 5 things that got me sleeping again'
 description: 'Why sleep breaks down in perimenopause, and the 5 things I actually use at night.'
 pubDate: 'Dec 01 2026'
+heroImage: '../../assets/hero-perimenopause-sleep.jpg'
 category: 'wellness'
 tags: ['sleep', 'perimenopause', 'magnesium', 'testosterone', 'hormones']
 featured: false
