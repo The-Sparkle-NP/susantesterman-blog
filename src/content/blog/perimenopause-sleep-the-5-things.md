@@ -1,52 +1,50 @@
 ---
 title: 'Perimenopause sleep: the 5 things that got me sleeping again'
-description: 'I used to sleep through thunderstorms. Then I turned 38 and started waking up at 3:17 a.m. every night. Here''s what actually helped.'
+description: 'Why sleep breaks down in perimenopause, and the 5 things I actually use at night.'
 pubDate: 'Dec 01 2026'
 category: 'wellness'
-tags: ['sleep', 'perimenopause', 'magnesium', 'cortisol', 'hormones']
+tags: ['sleep', 'perimenopause', 'magnesium', 'testosterone', 'hormones']
 featured: false
 ---
 
-I used to be a great sleeper. I could nap through a thunderstorm. Then I turned 38 and started waking up at 3:17 a.m. every night like I had a shift to catch.
+Sleep is often the first thing to shift in perimenopause, and the pattern is specific. Falling asleep is usually fine. You wake somewhere between 2 and 4 a.m. and can't get back to sleep. Within a few months you're running on four or five hours a night and can't figure out why.
 
-I'd lie there for forty minutes, drift off around 4:30, and the alarm would go at 6. The next day I'd run on espresso and vibes and wonder why I was short with everyone. It took me longer than I want to admit to figure out that it wasn't me. It was my hormones.
+Here's what's actually going on, and what I take for it myself.
 
-## What's actually waking you up
+## Why sleep breaks down in perimenopause
 
-Progesterone is the hormone that holds your sleep together. It quiets the nervous system. It's also the first one to drop in perimenopause, often in your mid-to-late 30s — well before anything else looks "off" on a routine lab.
+Progesterone is the hormone most responsible for staying asleep. It quiets the nervous system and holds the deeper stages of sleep together. Progesterone drops first in perimenopause, often by the mid to late 30s, before anything else looks abnormal on a routine lab.
 
-Around the same time, your cortisol rhythm starts to shift. Cortisol is supposed to be lowest around 3 a.m. and build toward morning. In perimenopause it can spike early, which is exactly that "awake for no reason" feeling. You're not anxious. Your body is mistiming a wake-up call.
+Testosterone declines at the same time, and it's rarely checked in women. Low testosterone contributes to fragmented sleep, early waking, and the flat, unrefreshed feeling in the morning.
 
-Then estrogen starts swinging, which affects your core temperature at night — so even a mild internal flush is enough to pull you out of deep sleep without fully waking you up.
+Estrogen then begins to swing, which affects body temperature at night. Even a mild internal flush is enough to pull you out of deep sleep without fully waking you.
 
-Three different hormones, all misbehaving at slightly different times.
+A single lab draw at 8 a.m. on a random day will almost never catch this. These hormones move across a cycle and across years, which is why a lot of women are told their labs are "normal" when they clearly aren't feeling that way.
 
-## What finally worked for me
+## The 5 things I actually use at night
 
-I'll spare you the nine months of trial and error. These five are the ones I'd buy again.
+**Magnesium glycinate, an hour before bed.** Glycinate is the form that crosses into the brain and calms the nervous system. Oxide is a stool softener. I take two capsules of [Pure Encapsulations Magnesium Glycinate 120 mg](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=) at night for a total of 240 mg. If you're new to it, start with one and work up. I order through my Fullscripts dispensary; patients get the practitioner discount when they order through my store.
 
-**Magnesium glycinate, an hour before bed.** Glycinate, specifically. Not oxide — that's a stool softener. Glycinate crosses into your brain and calms the nervous system. This is the single supplement I'd tell every woman over 35 to try first. I take two capsules of [Pure Encapsulations Magnesium Glycinate 120 mg](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=) at night — 240 mg, which is the dose that moved the needle for me. If you're new to it, start with one and work up. I get mine through my Fullscripts dispensary; patients get the practitioner discount when they order through my store.
+**Lemme Sleep gummies.** Magnesium, L-theanine, and a low dose of melatonin. Most store-bought melatonin products are overdosed by a factor of ten and can interfere with the cycle. [Lemme Sleep](https://www.amazon.com/s?k=lemme+sleep+gummies&tag=edenwellnessk-20) is dosed appropriately. I keep them on hand for nights I know will be short.
 
-**Lemme Sleep gummies.** Magnesium, L-theanine, and a low dose of melatonin. I'm picky about melatonin for women our age — most store-bought gummies are ten times the dose you actually need and can throw off your cycle. [Lemme Sleep](https://www.amazon.com/s?k=lemme+sleep+gummies&tag=edenwellnessk-20) is dosed sanely and tastes like candy. I keep them on my nightstand for the nights I know are going to be short.
+**Mouth tape.** Forced nasal breathing raises CO₂ tolerance and keeps you in deeper sleep. Of everything on this list, this is the change I notice most in how I feel at 6 a.m. I use [Hostage Tape](https://www.amazon.com/s?k=hostage+tape&tag=edenwellnessk-20).
 
-**Mouth tape.** I know how this sounds. I was skeptical too. Forcing nasal breathing raises your CO₂ tolerance and keeps you in deeper sleep, and the difference in how I feel at 6 a.m. is the biggest single change on this list. [Hostage Tape](https://www.amazon.com/s?k=hostage+tape&tag=edenwellnessk-20) is what I use.
+**A silk pillowcase.** Silk retains less heat than cotton. In perimenopause, even a one degree temperature difference at the face can be the difference between staying asleep and waking for an hour. [This is the one I use](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-20).
 
-**A silk pillowcase.** Cotton holds heat. Silk doesn't. A one-degree difference in your face at 3 a.m. is the difference between staying asleep and being up for an hour. Better for hair and skin too, but I bought it for the temperature. [This is the one](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-20).
+**A contoured sleep mask.** Flat sleep masks press against the eyelids and interfere with REM. Contoured masks have cups, so nothing touches the lashes. Total blackout, no pressure. I use [the Manta](https://www.amazon.com/s?k=manta+sleep+mask&tag=edenwellnessk-20). Even low levels of ambient light at night affect melatonin production.
 
-**A contoured sleep mask.** Flat masks press on your eyelids and interfere with REM. A contoured one has little cups, so nothing touches your lashes. Total blackout, no pressure. I use [the Manta](https://www.amazon.com/s?k=manta+sleep+mask&tag=edenwellnessk-20). Even a little bit of light moves your melatonin around at night, and bedrooms are never as dark as we think.
+## Things to stop doing
 
-## Things I had to let go of
+Caffeine after noon. The half-life of caffeine lengthens with age, and for most women in their 40s, one morning cup is the ceiling.
 
-Caffeine after noon. The half-life gets longer in your 40s. One real cup in the morning, and that's it now.
+Wine with dinner. Alcohol sedates you initially and then wakes you around 2 a.m. when your liver finishes metabolizing it.
 
-Wine with dinner. It puts you out and then wakes you up at 2 when your liver finishes metabolizing it. If I have a glass, I plan on a rough night.
+Your phone in the bedroom. The issue is less the blue light than the content. Work alerts late at night raise your heart rate and delay sleep onset.
 
-My phone in the bedroom. Not the blue light — the Slack messages. One alert at 10 p.m. and my heart rate is up.
+## When it isn't sleep hygiene
 
-## When it isn't just sleep hygiene
+If you've optimized the basics and still wake at 3 a.m. multiple nights a week, the issue is hormonal, not behavioral. The workup needs to look at the full cycle, not a single lab at 8 a.m. on a random day. Progesterone, estrogen, testosterone, thyroid, ferritin, vitamin D.
 
-If you've done all the boring stuff and you're still up at 3 a.m. five nights a week, that's hormones, not habits. You need a real workup — a whole-cycle picture, not one lab at 8 a.m. on a random Wednesday. Progesterone, estrogen, cortisol, thyroid, ferritin, vitamin D. The right person will order all of them without you having to fight for them.
+Persistent snoring, or waking up gasping, is sleep apnea until proven otherwise. Women are often told they're anxious for years before a sleep study is ordered.
 
-And if you snore loudly, wake up gasping, or your partner has mentioned either of those — that's sleep apnea until proven otherwise. Women get written off as anxious for years before anyone orders a sleep study. If that's you, ask for the study.
-
-If you're local to KC and want someone to actually look at this with you, that's [what I do all day](https://edenwellnesskc.com).
+If you're in Kansas City, this is what I do. [Come in and we'll look at your labs together.](https://edenwellnesskc.com)
