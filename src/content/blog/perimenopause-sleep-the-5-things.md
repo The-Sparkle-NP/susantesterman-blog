@@ -19,7 +19,7 @@ Testosterone declines at the same time, and it's rarely checked in women. Low te
 
 Estrogen then begins to swing, which affects body temperature at night. Even a mild internal flush is enough to pull you out of deep sleep without fully waking you.
 
-A single lab draw at 8 a.m. on a random day will almost never catch this. These hormones move across a cycle and across years, which is why a lot of women are told their labs are "normal" when they clearly aren't feeling that way.
+These hormones shift across a full cycle, not within a single point in time. A snapshot lab almost never catches the pattern, which is why so many women are told their labs look "normal" when they clearly aren't feeling that way.
 
 ## The 5 things I actually use at night
 
@@ -43,7 +43,7 @@ Your phone in the bedroom. The issue is less the blue light than the content. Wo
 
 ## When it isn't sleep hygiene
 
-If you've optimized the basics and still wake at 3 a.m. multiple nights a week, the issue is hormonal, not behavioral. The workup needs to look at the full cycle, not a single lab at 8 a.m. on a random day. Progesterone, estrogen, testosterone, thyroid, ferritin, vitamin D.
+If you've optimized the basics and still wake at 3 a.m. multiple nights a week, the issue is hormonal, not behavioral. The workup needs to look at the full cycle. Progesterone, estrogen, testosterone, thyroid, ferritin, vitamin D.
 
 Persistent snoring, or waking up gasping, is sleep apnea until proven otherwise. Women are often told they're anxious for years before a sleep study is ordered.
 
