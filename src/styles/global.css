@@ -92,15 +92,26 @@ p {
 	color: var(--ink);
 }
 
+.prose {
+	font-family: var(--font-serif);
+	text-rendering: optimizeLegibility;
+}
+
 .prose p {
 	margin: 0 0 0.9em;
 	font-size: 1.1rem;
 	line-height: 1.65;
+	font-family: var(--font-serif);
 }
 
 .prose ul,
 .prose ol {
 	margin: 0 0 1em;
+}
+
+.prose li {
+	font-family: var(--font-serif);
+	line-height: 1.6;
 }
 
 .prose h2 {
