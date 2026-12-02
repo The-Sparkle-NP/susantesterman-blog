@@ -45,7 +45,7 @@ Your phone in the bedroom. The issue is less the blue light than the content. Wo
 
 ## When it isn't sleep hygiene
 
-If you've optimized the basics and still wake at 3 a.m. multiple nights a week, the issue is hormonal, not behavioral. The workup needs to look at the full picture. Progesterone, estrogen, testosterone, thyroid, ferritin, vitamin D.
+If you've optimized the basics and still wake at 3 a.m. multiple nights a week, the issue is hormonal, not behavioral. The workup needs to look at the full picture. Progesterone, estrogen, testosterone, thyroid, ferritin, vitamin D. If you're considering hormone therapy after that, I wrote about [what HRT actually is and what should happen before you start](/blog/hrt-what-nobody-tells-you/).
 
 Persistent snoring, or waking up gasping, is sleep apnea until proven otherwise. Women are often told they're anxious for years before a sleep study is ordered.
 

@@ -52,7 +52,7 @@ I don't love the way the internet talks about hormones. It is either doom (you a
 
 ## What I don't know yet
 
-I don't know whether I'll need hormone therapy at some point. I probably will. A lot of the smartest women I know have landed there, and the research is more encouraging than it was fifteen years ago. When I do, I'll write about it.
+I don't know whether I'll need hormone therapy at some point. I probably will. A lot of the smartest women I know have landed there, and the research is more encouraging than it was fifteen years ago. When I do, I'll write about it. If you're already further down that road than I am, I wrote about [what the full HRT workup should actually include](/blog/hrt-what-nobody-tells-you/).
 
 Just know that if you have the quiet suspicion that something is off and nobody is listening to you, you're not imagining it. Go find someone who will. There are more of us now than there used to be.
 
