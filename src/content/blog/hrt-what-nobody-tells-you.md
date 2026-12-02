@@ -26,7 +26,7 @@ The women studied were in their mid-60s, started on synthetic hormones a decade 
 
 Nobody told women that. The fear outlived the data by 20 years. Dr. Mary Claire Haver's [The New Menopause](https://www.amazon.com/s?k=the+new+menopause+mary+claire+haver&tag=edenwellnessk-20) walks through the data if you want the longer version.
 
-> The fear outlived the data by 20 years.
+<p class="pullquote">The fear outlived the data by 20 years.</p>
 
 ## What should happen before HRT
 
