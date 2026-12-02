@@ -7,6 +7,7 @@ category: 'wellness'
 tags: ['hrt', 'hormones', 'perimenopause', 'bioidentical', 'testosterone']
 featured: false
 draft: false
+pinterestUrl: 'https://www.pinterest.com/pin/267823509088109553/'
 ---
 
 The first HRT conversation most women have is not with their provider. It's with a friend, a podcast, or a search at 2 a.m. By the time they get to someone who actually treats hormones, they've been told "you're too young" or "try an antidepressant" for years.
