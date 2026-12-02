@@ -2,6 +2,7 @@
 title: 'HRT: what nobody tells you before you start'
 description: 'What bioidentical hormone replacement actually is, why most women fear it for the wrong reason, and the workup that should happen before you ever take a pill or wear a patch.'
 pubDate: 'Dec 02 2026'
+heroImage: '../../assets/hero-hrt.jpg'
 category: 'wellness'
 tags: ['hrt', 'hormones', 'perimenopause', 'bioidentical', 'testosterone']
 featured: false
