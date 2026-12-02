@@ -24,7 +24,7 @@ export const BRAND_HANDLE = 'the sparkle np';
 export const ADSENSE_PUBLISHER_ID = 'ca-pub-4003598880085265';
 
 // Google Analytics 4 Measurement ID (optional). Looks like "G-XXXXXXXXXX".
-export const GA_MEASUREMENT_ID = '';
+export const GA_MEASUREMENT_ID = 'G-1S3T4D7SDQ';
 
 // The categories shown in the nav and used in post frontmatter.
 // Labels are Pinterest-search phrases, slugs stay unchanged (don't break URLs).
