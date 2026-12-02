@@ -63,6 +63,10 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 					</div>
 				)}
 
+				<p class="affiliate-disclosure">
+					Some links below are affiliate. If you buy through them, I may earn a small commission at no extra cost to you. I only link what I use myself.
+				</p>
+
 				<div class="prose">
 					<slot />
 				</div>
@@ -168,6 +172,18 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 				margin: 0 auto;
 				border-radius: 12px;
 				box-shadow: var(--box-shadow);
+			}
+			.affiliate-disclosure {
+				max-width: 680px;
+				margin: 0 auto 2em;
+				padding: 0.8em 1em;
+				font-family: var(--font-sans);
+				font-size: 0.78rem;
+				line-height: 1.5;
+				color: var(--muted);
+				text-align: center;
+				border-top: 1px solid var(--rule);
+				border-bottom: 1px solid var(--rule);
 			}
 			.prose {
 				max-width: 680px;
