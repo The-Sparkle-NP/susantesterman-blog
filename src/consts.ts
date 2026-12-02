@@ -21,7 +21,7 @@ export const BRAND_HANDLE = 'the sparkle np';
 
 // Google AdSense publisher ID. Looks like "ca-pub-1234567890123456".
 // Leave as an empty string until you're approved — the ad script won't load.
-export const ADSENSE_PUBLISHER_ID = '';
+export const ADSENSE_PUBLISHER_ID = 'ca-pub-4003598880085265';
 
 // Google Analytics 4 Measurement ID (optional). Looks like "G-XXXXXXXXXX".
 export const GA_MEASUREMENT_ID = '';
