@@ -166,6 +166,7 @@ blockquote {
 }
 
 /* Editorial pull quote — magazine-style break in long-form prose. */
+.prose .pullquote,
 .pullquote {
 	font-family: var(--font-display);
 	font-size: 3.4rem;
@@ -183,6 +184,7 @@ blockquote {
 }
 
 @media (max-width: 720px) {
+	.prose .pullquote,
 	.pullquote {
 		font-size: 2.1rem;
 		padding: 0.9em 0.5em;
