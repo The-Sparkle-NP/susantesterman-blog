@@ -21,10 +21,10 @@ The main reason perimenopause supplement plans fail is not the formula. It's tha
 
 One Perelel Perimenopause Support Pack daily delivers:
 
-- **Peri Multivitamin.** Two capsules. Includes methylated B12 (not cyanocobalamin), standard core vitamins and minerals.
-- **Omega DHA + EPA.** One softgel.
+- **Peri Multivitamin.** Two capsules. Methylated B12, a full B-complex, 4,000 IU vitamin D, 30 mcg vitamin K2 as MK-7, 100 mg L-Theanine, plus essential minerals including some magnesium.
+- **Omega DHA + EPA.** One softgel. 250 mg DHA and 100 mg EPA.
 - **Metabolic Support.** One capsule. 100 mg L-Carnitine, 50 mg Berberine, 50 mg Green Tea Extract.
-- **Perimenopause Complex.** One capsule. Proprietary formulation that includes 125 mg Sensoril ashwagandha.
+- **Perimenopause Complex.** One capsule. Includes 125 mg Sensoril ashwagandha, DIM, and rhubarb root extract.
 
 It's affordable, especially on the monthly subscription. Third-party tested, Clean Label Project purity award, formulated by OB/GYNs.
 
@@ -36,7 +36,13 @@ It's affordable, especially on the monthly subscription. Third-party tested, Cle
 
 **125 mg Sensoril ashwagandha.** Sensoril is a well-studied branded ashwagandha extract. The dose here is a real one. It can genuinely take the edge off the stress piece of perimenopause.
 
-**Omega-3s included daily.** Perimenopause changes how our skin, brain, and joints respond to inflammation. Having a daily omega built into the pack means it actually gets taken.
+**Vitamin D at 4,000 IU paired with K2 as MK-7.** This is the kind of pairing I'd actually dose. 4,000 IU is a real starting dose for most women I see, not a label sprinkle. Pairing it with MK-7 vitamin K2 helps direct calcium toward bone instead of soft tissue. Thoughtful choice.
+
+**L-Theanine at 100 mg.** This is a clinically meaningful dose for calm focus and sleep onset. L-Theanine works gently and non-sedating, and pairs beautifully with the ashwagandha. Most pure multivitamins skip this. Perelel included it.
+
+**DIM and rhubarb root in the Perimenopause Complex.** DIM supports the estrogen metabolism pathway that matters during perimenopause. Rhubarb root extract has clinical data for perimenopause symptoms including hot flashes. Both are considered inclusions, not filler.
+
+**Omega-3s built into the daily pack.** 350 mg combined EPA and DHA is a maintenance dose, not the therapeutic amount brain and mood research uses, but having any omega-3 built into a pack you take daily beats a separate bottle you forget about.
 
 **Third-party testing and transparent sourcing.** The supplement industry runs on trust me. Clean Label Project certification means the product actually got tested for heavy metals, pesticides, and contaminants. That matters more than most of the other claims on any label.
 
@@ -56,9 +62,9 @@ None of this is a knock on the pack. It's about matching your reason for taking 
 
 For most of my perimenopause patients, two or three additions round this out.
 
-**Magnesium glycinate at night.** This is one of my favorite perimenopause interventions, period. The pack doesn't include it, and it works beautifully alongside the pack. I use [Pure Encapsulations Magnesium Glycinate through Fullscripts](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=). More on why in [the sleep post](/blog/perimenopause-sleep-the-5-things/).
+**Magnesium glycinate at night.** The pack contains some magnesium in its multi, but not at the therapeutic glycinate dose I use for perimenopause sleep. The pairing works beautifully. I use [Pure Encapsulations Magnesium Glycinate through Fullscripts](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=). More on why in [the sleep post](/blog/perimenopause-sleep-the-5-things/).
 
-**Vitamin D if your levels are low.** The pack contains some D, but without knowing your actual number, we can't say whether it's enough. A ferritin and vitamin D check from your provider is worth doing once a year through this transition.
+**A yearly labs check anyway.** The pack covers vitamin D at a reasonable 4,000 IU, but your actual number still matters. Iron needs in perimenopause also vary enough that a ferritin check once a year is worth the visit.
 
 **The hormone conversation, separately.** Supplements are supportive, not replacement therapy. If the symptoms you're actually trying to fix are hormonal, this pack won't do that work on its own. [I wrote about what the real HRT workup should look like here.](/blog/hrt-what-nobody-tells-you/)
 
