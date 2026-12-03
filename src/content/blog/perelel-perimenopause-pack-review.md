@@ -6,7 +6,7 @@ category: 'wellness'
 tags: ['perelel', 'supplements', 'perimenopause', 'review']
 featured: false
 draft: false
-pinterestUrl: 'https://www.pinterest.com/pin/267823509088192285/'
+pinterestUrl: 'https://www.pinterest.com/pin/267823509088197348/'
 ---
 
 A lot of my perimenopause patients walk in with a supplement photo lineup on their phone. One bottle is on the sink, three live in a drawer, and the newest one is a subscription box they ordered after a Reel at 11 p.m. The Perelel Perimenopause Support Pack is the box they ask me about most right now.
