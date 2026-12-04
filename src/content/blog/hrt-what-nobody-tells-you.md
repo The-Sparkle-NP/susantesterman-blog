@@ -67,7 +67,7 @@ It rarely gets tested because the standard panel doesn't include it, and insuran
 
 ## What it feels like when it's working
 
-Sleep returns. The 3 a.m. wake-ups quiet down. Energy comes back in the afternoon. Mood lifts the way the first week of spring feels after a long winter. Libido comes back. Muscle holds. The flat, blurry feeling clears.
+Sleep returns. The 3 a.m. wake-ups quiet down. [Night sweats](/blog/perimenopause-night-sweats-what-helps/) are one of the most HRT-responsive symptoms there is. Energy comes back in the afternoon. Mood lifts the way the first week of spring feels after a long winter. Libido comes back. Muscle holds. The flat, blurry feeling clears.
 
 HRT can take up to 12 weeks for the full picture to show up. If nothing has shifted by then on a reasonable dose, the formulation or the dosing is the problem, not the whole approach.
 

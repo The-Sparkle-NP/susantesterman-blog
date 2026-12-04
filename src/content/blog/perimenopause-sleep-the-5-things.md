@@ -19,7 +19,7 @@ Progesterone is the hormone most responsible for staying asleep. It quiets the n
 
 Testosterone declines at the same time, and it's rarely checked in women. Low testosterone contributes to fragmented sleep, early waking, and the flat, unrefreshed feeling in the morning.
 
-Estrogen then begins to swing, which affects body temperature at night. Even a mild internal flush is enough to pull you out of deep sleep without fully waking you.
+Estrogen then begins to swing, which affects body temperature at night. Even a mild internal flush is enough to pull you out of deep sleep without fully waking you. If yours has crossed into actual night sweats, I wrote about [what's going on and what helps](/blog/perimenopause-night-sweats-what-helps/).
 
 These hormones fluctuate over time. A snapshot lab almost never catches the pattern, which is why so many women are told their labs look "normal" when they clearly aren't feeling that way.
 
