@@ -2,6 +2,7 @@
 title: "The Perelel Perimenopause Pack: a Nurse Practitioner's honest review"
 description: "What's actually in the Perelel Perimenopause Support Pack, what it does well, what I'd pair with it, and who it's a great fit for."
 pubDate: 'Dec 02 2026'
+heroImage: '../../assets/hero-perelel.jpg'
 category: 'wellness'
 tags: ['perelel', 'supplements', 'perimenopause', 'review']
 featured: false
