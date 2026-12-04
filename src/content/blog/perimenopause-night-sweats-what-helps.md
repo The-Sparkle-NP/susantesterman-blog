@@ -6,6 +6,7 @@ category: 'wellness'
 tags: ['perimenopause', 'night sweats', 'hot flashes', 'sleep', 'hrt']
 featured: false
 draft: false
+pinterestUrl: 'https://www.pinterest.com/pin/267823509088286934/'
 ---
 
 Night sweats wake most women up around 3 a.m. in perimenopause, and the usual advice is to crank the AC and apologize to your spouse. You can do better than that. There is a specific physiology here, and a surprisingly long list of things that actually help.
