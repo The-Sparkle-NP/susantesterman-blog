@@ -2,6 +2,9 @@
 title: "Perimenopause night sweats: what's happening and what actually helps"
 description: "Why hot flashes and night sweats happen in perimenopause, what makes them worse at night, the cooling tools that actually help, and when HRT belongs in the conversation."
 pubDate: 'Dec 03 2026'
+heroImage: '../../assets/hero-night-sweats.jpg'
+heroImageAlt: 'A dark 3 a.m. bedroom lit by moonlight, with a vintage alarm clock, burgundy flowers, and rumpled linen sheets'
+hideHeaderText: true
 category: 'wellness'
 tags: ['perimenopause', 'night sweats', 'hot flashes', 'sleep', 'hrt']
 featured: false

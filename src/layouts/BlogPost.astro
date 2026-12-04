@@ -10,8 +10,18 @@ import { CATEGORIES, AUTHOR_NAME, BRAND_MONOGRAM } from '../consts';
 
 type Props = CollectionEntry<'blog'>['data'] & { readingTime?: number };
 
-const { title, description, pubDate, updatedDate, heroImage, category, tags, readingTime } =
-	Astro.props;
+const {
+	title,
+	description,
+	pubDate,
+	updatedDate,
+	heroImage,
+	heroImageAlt,
+	hideHeaderText,
+	category,
+	tags,
+	readingTime,
+} = Astro.props;
 const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? category;
 ---
 
@@ -33,8 +43,8 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 					<a href={`/category/${category}/`} class="cat-link">
 						<span class={`tag ${category}`}>{categoryLabel}</span>
 					</a>
-					<h1>{title}</h1>
-					<p class="post-dek">{description}</p>
+					<h1 class={hideHeaderText ? 'sr-only' : ''}>{title}</h1>
+					<p class={`post-dek${hideHeaderText ? ' sr-only' : ''}`}>{description}</p>
 					<div class="byline">
 						<span class="byline-avatar" aria-hidden="true">{BRAND_MONOGRAM}</span>
 						<div class="byline-meta">
@@ -59,7 +69,7 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 
 				{heroImage && (
 					<div class="hero-image">
-						<Image width={1200} height={700} src={heroImage} alt="" />
+						<Image width={1200} height={700} src={heroImage} alt={heroImageAlt ?? ''} />
 					</div>
 				)}
 

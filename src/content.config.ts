@@ -11,6 +11,8 @@ const blog = defineCollection({
 			pubDate: z.coerce.date(),
 			updatedDate: z.coerce.date().optional(),
 			heroImage: z.optional(image()),
+			heroImageAlt: z.string().optional(),
+			hideHeaderText: z.boolean().default(false),
 			category: z.enum(['wellness', 'beauty', 'aesthetics', 'lifestyle']),
 			tags: z.array(z.string()).default([]),
 			featured: z.boolean().default(false),
