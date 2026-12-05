@@ -79,7 +79,7 @@ HRT can take up to 12 weeks for the full picture to show up. If nothing has shif
 
 **Staying with a provider who dismisses symptoms.** If "your labs are normal, you're fine" is what you hear every visit, you are not with a provider who treats hormones.
 
-If you want the longer story of why we were never told any of this, I wrote about it in [the hormones conversation nobody had with us](/blog/the-hormones-conversation-no-one-had-with-me/).
+If you want the longer story of why we were never told any of this, I wrote about it in [the hormones conversation nobody had with us](/blog/the-hormones-conversation-no-one-had-with-me/). And if you're losing weight on a GLP-1 at the same time, your face has its own layered story, which I walked through in [what's actually happening with Ozempic face](/blog/ozempic-face-what-helps/).
 
 ## If you're in Kansas City
 

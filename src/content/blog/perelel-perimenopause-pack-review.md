@@ -69,6 +69,8 @@ For most of my perimenopause patients, two or three additions round this out.
 
 **The hormone conversation, separately.** Supplements are supportive, not replacement therapy. If the symptoms you're actually trying to fix are hormonal, this pack won't do that work on its own. [I wrote about what the real HRT workup should look like here.](/blog/hrt-what-nobody-tells-you/)
 
+**If you're on a GLP-1, your face has its own story.** The supplement pack won't address the facial changes that come with rapid weight loss on top of perimenopause. That's a layered conversation I walked through in [what's actually happening with Ozempic face](/blog/ozempic-face-what-helps/).
+
 ## Who it's a great fit for
 
 - Women in their late 30s and 40s who have been meaning to take supplements but don't
