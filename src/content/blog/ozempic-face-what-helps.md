@@ -2,6 +2,9 @@
 title: "Ozempic face: what's actually happening (and the question I ask first)"
 description: "What happens to the face when weight loss and perimenopause arrive at the same time, why GLP-1s make it feel sudden, what actually helps before any needle, and the order injectables should go in if you decide you want them."
 pubDate: 'Dec 04 2026'
+heroImage: '../../assets/hero-ozempic-face.jpg'
+heroImageAlt: 'A moody vintage vanity lit by warm morning light with a cut-crystal perfume bottle, cream jar, dusty mauve dried peony, gold hoop earrings, and a silk robe draped over an antique chair'
+hideHeaderText: true
 category: 'aesthetics'
 tags: ['ozempic face', 'glp-1', 'perimenopause', 'filler', 'weight loss', 'botox']
 featured: false
