@@ -56,7 +56,7 @@ Before the needle gets pointed at anything cosmetic, there's a protocol.
 
 The honest order of operations looks more like this:
 
-**Start biostimulators during the weight loss, not after.** Sculptra and Hyperdilute Radiesse both prompt your body to build its own collagen over months, which is the scaffolding that's thinning in the first place. The current international injector consensus actually recommends starting these alongside the GLP-1, not waiting for a plateau. Think of it as rebuilding the collagen cushion while the fat is coming out.
+**Biostimulators are individualized, not a universal protocol.** Sculptra and Hyperdilute Radiesse both prompt your body to build its own collagen over months, which is the scaffolding that's thinning in the first place. Everyone is different. Some women do well with one or two sessions during active weight loss to keep the collagen from falling behind the fat loss. After the weight has stabilized, biostim keeps going as part of ongoing aging support, not as a one-time series. Rebuilding scaffolding is a long game, not a weight-loss project.
 
 **Save HA filler for after weight has stabilized.** HA is an instant fill. It sits where you put it until it breaks down. That makes it perfect for targeted zones once the face has stopped moving, and the wrong choice before. Perioral lines, a discrete tear trough, a deep cheek hollow after stability, yes. A full cheek flood during active weight loss, no.
 
