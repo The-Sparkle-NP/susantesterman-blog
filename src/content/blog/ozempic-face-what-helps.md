@@ -9,7 +9,9 @@ category: 'aesthetics'
 tags: ['ozempic face', 'glp-1', 'perimenopause', 'filler', 'weight loss', 'botox']
 featured: false
 draft: false
-pinterestUrl: 'https://www.pinterest.com/pin/267823509088397216/'
+pinterestPins:
+  - 'https://www.pinterest.com/pin/267823509088397216/'
+  - 'https://www.pinterest.com/pin/267823509088505081/'
 ---
 
 Women come into my clinic on GLP-1 medications and, somewhere around pound 25 or 30, they look in the mirror and see a face they don't recognize. Not just thinner. Older. The internet calls it "Ozempic face" and the usual advice is either stop the medication or get filler. Both of those are the lazy answer.
