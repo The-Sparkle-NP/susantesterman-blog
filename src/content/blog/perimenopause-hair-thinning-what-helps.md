@@ -3,7 +3,7 @@ title: "Perimenopause hair thinning: what's actually happening and what moves th
 description: "Why hair sheds in perimenopause, the workup that should happen before any supplement, and the three supplements with evidence behind them."
 pubDate: 'Dec 05 2026'
 heroImage: '../../assets/hero-perimenopause-hair-thinning.jpg'
-heroImageAlt: 'A warm morning editorial still life: a small amber apothecary dropper bottle on cream linen, beside a dried mauve rose and a dusty-mauve satin ribbon. Soft window light from the upper left, visible dust motes. Overlaid in italic serif: "The hair conversation nobody has in your 40s."'
+heroImageAlt: 'A moody editorial still life on a dark walnut vanity: a vintage silver-backed brush lying on its side with loose hair strands wound through the bristles, a single gold hoop earring and fine chain beside it. Warm Edison bulb bokeh backlight glowing out of deep shadow. Overlaid in italic serif: "The hair conversation nobody has in your 40s."'
 hideHeaderText: true
 pinterestPins:
   - 'https://www.pinterest.com/pin/267823509088965187/'
