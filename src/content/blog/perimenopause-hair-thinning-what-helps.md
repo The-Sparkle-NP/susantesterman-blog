@@ -7,6 +7,7 @@ heroImageAlt: 'A moody editorial still life on a dark walnut vanity: a vintage s
 hideHeaderText: true
 pinterestPins:
   - 'https://www.pinterest.com/pin/267823509088965187/'
+  - 'https://www.pinterest.com/pin/267823509089018624/'
 category: 'wellness'
 tags: ['hair thinning', 'telogen effluvium', 'perimenopause', 'supplements', 'ferritin']
 featured: false
