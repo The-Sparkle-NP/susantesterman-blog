@@ -40,7 +40,7 @@ Weight loss has always aged the face. The plastic surgery literature has been de
 
 The face doesn't age overnight. The timeline just collapses from a decade into 18 months. The mirror catches up to a physiology that was coming anyway.
 
-And it's not only your face. A lot of women on rapid weight loss also notice hair shedding about three to four months in. That's telogen effluvium, driven by the physiologic stress of the loss itself. It reverses once weight stabilizes. One more thing the internet blames on the medication when it's really the loss.
+And it's not only your face. A lot of women on rapid weight loss also notice hair shedding about three to four months in. That's telogen effluvium, driven by the physiologic stress of the loss itself. It reverses once weight stabilizes. One more thing the internet blames on the medication when it's really the loss. If you want the full breakdown on what helps, I wrote about [perimenopause hair thinning here](/blog/perimenopause-hair-thinning-what-helps/).
 
 ## What helps first (and isn't filler)
 

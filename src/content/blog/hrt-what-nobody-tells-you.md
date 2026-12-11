@@ -40,7 +40,7 @@ The panel should include:
 - **Estradiol.** Swings wildly in perimenopause. One number is a snapshot.
 - **Testosterone.** Rarely tested in women. Low testosterone shows up as fatigue, loss of libido, mood flatness, and fragmented sleep.
 - **Thyroid.** TSH alone misses a lot.
-- **Ferritin.** Iron stores. Low ferritin mimics thyroid problems.
+- **Ferritin.** Iron stores. Low ferritin mimics thyroid problems and is one of the biggest drivers of [perimenopause hair shedding](/blog/perimenopause-hair-thinning-what-helps/).
 - **Vitamin D.**
 
 If a provider wants to start HRT without checking these, that's a problem.
