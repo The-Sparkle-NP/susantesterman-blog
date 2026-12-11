@@ -1,6 +1,6 @@
 ---
 title: "Perimenopause hair thinning: what's actually happening and what moves the needle"
-description: "Why hair sheds in perimenopause, the workup that should happen before any supplement, the three supplements with evidence behind them, and the ones to stop wasting money on."
+description: "Why hair sheds in perimenopause, the workup that should happen before any supplement, and the three supplements with evidence behind them."
 pubDate: 'Dec 05 2026'
 category: 'wellness'
 tags: ['hair thinning', 'telogen effluvium', 'perimenopause', 'supplements', 'ferritin']
