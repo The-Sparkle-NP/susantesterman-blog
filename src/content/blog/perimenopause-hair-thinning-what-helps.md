@@ -63,7 +63,7 @@ Not a dozen. Three.
 
 **[Pure Encapsulations Vitamin D3 & K2 4,000 IU](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtMTAwMTc0).** D at a real dose, paired with K2 as MK-7 to direct calcium toward bone instead of soft tissue. Dose it from your actual 25-OH-D level, not guessing.
 
-**[Nutrafol Women's Balance](https://www.amazon.com/s?k=nutrafol+women%27s+balance&tag=edenwellnessk-20).** The one brand-name hair supplement with a perimenopause-specific RCT behind it. Six-month trial in women 45 to 65 showed significant hair count and diameter gains over placebo. Four capsules a day, not cheap, and an adjunct to correcting ferritin and D, not a replacement for it.
+**[Nutrafol Women's Balance](https://www.amazon.com/s?k=nutrafol+women%27s+balance&tag=edenwellnessk-blog-20).** The one brand-name hair supplement with a perimenopause-specific RCT behind it. Six-month trial in women 45 to 65 showed significant hair count and diameter gains over placebo. Four capsules a day, not cheap, and an adjunct to correcting ferritin and D, not a replacement for it.
 
 That's the list.
 
@@ -73,15 +73,15 @@ If you'd rather have D3/K2 built into a daily pack instead of a standalone bottl
 
 The supplements aren't the whole story. The top of your head matters too, and the research actually exists for a few of these.
 
-**[Cliganic 100% Pure Rosemary Essential Oil](https://www.amazon.com/s?k=cliganic+organic+rosemary+essential+oil&tag=edenwellnessk-20).** The 2015 Panahi trial found 3% rosemary oil non-inferior to 2% minoxidil for androgenetic alopecia at six months. Pure matters. Blended "rosemary mint" oils dilute the active ingredient and add fragrance that can irritate the scalp. Dilute in a carrier oil like jojoba or MCT, massage into the scalp, leave on overnight.
+**[Cliganic 100% Pure Rosemary Essential Oil](https://www.amazon.com/s?k=cliganic+organic+rosemary+essential+oil&tag=edenwellnessk-blog-20).** The 2015 Panahi trial found 3% rosemary oil non-inferior to 2% minoxidil for androgenetic alopecia at six months. Pure matters. Blended "rosemary mint" oils dilute the active ingredient and add fragrance that can irritate the scalp. Dilute in a carrier oil like jojoba or MCT, massage into the scalp, leave on overnight.
 
-**[The Ordinary Multi-Peptide Serum for Hair Density](https://www.amazon.com/s?k=the+ordinary+multi-peptide+serum+hair+density&tag=edenwellnessk-20).** Built around REDENSYL, which showed a 24.6% hair density increase versus 6.9% placebo in an 84-day trial. Also contains Capixyl, Procapil, and caffeine. Affordable. Daily on damp scalp.
+**[The Ordinary Multi-Peptide Serum for Hair Density](https://www.amazon.com/s?k=the+ordinary+multi-peptide+serum+hair+density&tag=edenwellnessk-blog-20).** Built around REDENSYL, which showed a 24.6% hair density increase versus 6.9% placebo in an 84-day trial. Also contains Capixyl, Procapil, and caffeine. Affordable. Daily on damp scalp.
 
-**[Blissy silk pillowcase](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-20).** Same one I recommend in [the night sweats post](/blog/perimenopause-night-sweats-what-helps/). Reduces overnight friction. Hair sheds less when it isn't being rubbed against cotton for seven hours.
+**[Blissy silk pillowcase](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-blog-20).** Same one I recommend in [the night sweats post](/blog/perimenopause-night-sweats-what-helps/). Reduces overnight friction. Hair sheds less when it isn't being rubbed against cotton for seven hours.
 
-**[Heeta Scalp Massager Shampoo Brush](https://www.amazon.com/s?k=heeta+scalp+massager+shampoo+brush&tag=edenwellnessk-20).** A 2016 standardized scalp massage study showed increased hair thickness at 24 weeks. Four minutes a day in the shower.
+**[Heeta Scalp Massager Shampoo Brush](https://www.amazon.com/s?k=heeta+scalp+massager+shampoo+brush&tag=edenwellnessk-blog-20).** A 2016 standardized scalp massage study showed increased hair thickness at 24 weeks. Four minutes a day in the shower.
 
-**[Wet Brush Original Detangler](https://www.amazon.com/s?k=wet+brush+original+detangler&tag=edenwellnessk-20).** Wet hair is about 30% weaker than dry hair. A lot of what you're calling thinning when you brush after your shower is actually breakage from the wrong tool on wet hair. The fix is cheap.
+**[Wet Brush Original Detangler](https://www.amazon.com/s?k=wet+brush+original+detangler&tag=edenwellnessk-blog-20).** Wet hair is about 30% weaker than dry hair. A lot of what you're calling thinning when you brush after your shower is actually breakage from the wrong tool on wet hair. The fix is cheap.
 
 ## What I'd push back on
 

@@ -26,7 +26,7 @@ The 2002 Women's Health Initiative was a large study that got a headline: HRT in
 
 The women studied were in their mid-60s, started on synthetic hormones a decade after menopause. The study used Premarin (conjugated horse urine estrogen) and medroxyprogesterone (a synthetic progestin). The risk signal was small, specific to that drug combination in that age group, and did not apply to bioidentical HRT started in perimenopause.
 
-Nobody told women that. The fear outlived the data by 20 years. Dr. Mary Claire Haver's [The New Menopause](https://www.amazon.com/s?k=the+new+menopause+mary+claire+haver&tag=edenwellnessk-20) walks through the data if you want the longer version.
+Nobody told women that. The fear outlived the data by 20 years. Dr. Mary Claire Haver's [The New Menopause](https://www.amazon.com/s?k=the+new+menopause+mary+claire+haver&tag=edenwellnessk-blog-20) walks through the data if you want the longer version.
 
 <p class="pullquote">The fear outlived the data by 20 years.</p>
 

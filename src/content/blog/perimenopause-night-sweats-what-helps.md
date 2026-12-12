@@ -40,13 +40,13 @@ Lifestyle doesn't cause night sweats. It amplifies them. These are the quickest 
 
 These are the things I tell women to actually buy.
 
-**A cooling mattress pad.** Active cooling pads work on the actual physical problem of temperature, which is more useful for most women than any single pill. The [Chilipad Dock Pro](https://www.amazon.com/s?k=chilipad+dock+pro&tag=edenwellnessk-20) is the one I see women succeed with most often. The [BedJet 3](https://www.amazon.com/s?k=bedjet+3&tag=edenwellnessk-20) is a strong air-based backup if you don't want water in your bed.
+**A cooling mattress pad.** Active cooling pads work on the actual physical problem of temperature, which is more useful for most women than any single pill. The [Chilipad Dock Pro](https://www.amazon.com/s?k=chilipad+dock+pro&tag=edenwellnessk-blog-20) is the one I see women succeed with most often. The [BedJet 3](https://www.amazon.com/s?k=bedjet+3&tag=edenwellnessk-blog-20) is a strong air-based backup if you don't want water in your bed.
 
-**Bamboo sheets.** Cotton holds heat and moisture. Bamboo breathes and wicks. [Cozy Earth bamboo sheets](https://www.amazon.com/s?k=cozy+earth+bamboo+sheet+set&tag=edenwellnessk-20) are the ones with the strongest editorial consensus for hot flashes specifically.
+**Bamboo sheets.** Cotton holds heat and moisture. Bamboo breathes and wicks. [Cozy Earth bamboo sheets](https://www.amazon.com/s?k=cozy+earth+bamboo+sheet+set&tag=edenwellnessk-blog-20) are the ones with the strongest editorial consensus for hot flashes specifically.
 
-**Moisture-wicking pajamas.** Pima cotton stays wet. A technical wicking fiber doesn't. [Cool-Jams](https://www.amazon.com/s?k=cool-jams+pajamas+women&tag=edenwellnessk-20) were engineered for this exact problem. The difference in how you wake up is immediate.
+**Moisture-wicking pajamas.** Pima cotton stays wet. A technical wicking fiber doesn't. [Cool-Jams](https://www.amazon.com/s?k=cool-jams+pajamas+women&tag=edenwellnessk-blog-20) were engineered for this exact problem. The difference in how you wake up is immediate.
 
-**A silk pillowcase.** Temperature regulation at the face is enough to make or break a sleep stage. I use [Blissy](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-20).
+**A silk pillowcase.** Temperature regulation at the face is enough to make or break a sleep stage. I use [Blissy](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-blog-20).
 
 **Magnesium glycinate at night.** Won't stop the flash itself, but it softens the nervous system response and helps you fall back to sleep faster when a flash does wake you. I take two capsules of [Pure Encapsulations Magnesium Glycinate 120 mg](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=) at night for 240 mg total. More on the sleep piece in [the sleep post](/blog/perimenopause-sleep-the-5-things/).
 

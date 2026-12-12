@@ -27,13 +27,13 @@ These hormones fluctuate over time. A snapshot lab almost never catches the patt
 
 **Magnesium glycinate, an hour before bed.** Glycinate is the form that crosses into the brain and calms the nervous system. Oxide is a stool softener. I take two capsules of [Pure Encapsulations Magnesium Glycinate 120 mg](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=) at night for a total of 240 mg. If you're new to it, start with one and work up. I order through my Fullscripts dispensary; patients get the practitioner discount when they order through my store.
 
-**Lemme Sleep gummies.** Magnesium, L-theanine, and a low dose of melatonin. Most store-bought melatonin products are overdosed by a factor of ten and can interfere with the cycle. [Lemme Sleep](https://www.amazon.com/s?k=lemme+sleep+gummies&tag=edenwellnessk-20) is dosed appropriately. I keep them on hand for nights I know will be short.
+**Lemme Sleep gummies.** Magnesium, L-theanine, and a low dose of melatonin. Most store-bought melatonin products are overdosed by a factor of ten and can interfere with the cycle. [Lemme Sleep](https://www.amazon.com/s?k=lemme+sleep+gummies&tag=edenwellnessk-blog-20) is dosed appropriately. I keep them on hand for nights I know will be short.
 
-**Mouth tape.** Forced nasal breathing raises CO₂ tolerance and keeps you in deeper sleep. Of everything on this list, this is the change I notice most in how I feel at 6 a.m. I use [Hostage Tape](https://www.amazon.com/s?k=hostage+tape&tag=edenwellnessk-20).
+**Mouth tape.** Forced nasal breathing raises CO₂ tolerance and keeps you in deeper sleep. Of everything on this list, this is the change I notice most in how I feel at 6 a.m. I use [Hostage Tape](https://www.amazon.com/s?k=hostage+tape&tag=edenwellnessk-blog-20).
 
-**A silk pillowcase.** Silk retains less heat than cotton. In perimenopause, even a one degree temperature difference at the face can be the difference between staying asleep and waking for an hour. [This is the one I use](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-20).
+**A silk pillowcase.** Silk retains less heat than cotton. In perimenopause, even a one degree temperature difference at the face can be the difference between staying asleep and waking for an hour. [This is the one I use](https://www.amazon.com/s?k=blissy+silk+pillowcase&tag=edenwellnessk-blog-20).
 
-**A contoured sleep mask.** Flat sleep masks press against the eyelids and interfere with REM. Contoured masks have cups, so nothing touches the lashes. Total blackout, no pressure. I use [the Manta](https://www.amazon.com/s?k=manta+sleep+mask&tag=edenwellnessk-20). Even low levels of ambient light at night affect melatonin production.
+**A contoured sleep mask.** Flat sleep masks press against the eyelids and interfere with REM. Contoured masks have cups, so nothing touches the lashes. Total blackout, no pressure. I use [the Manta](https://www.amazon.com/s?k=manta+sleep+mask&tag=edenwellnessk-blog-20). Even low levels of ambient light at night affect melatonin production.
 
 ## Things to stop doing
 
