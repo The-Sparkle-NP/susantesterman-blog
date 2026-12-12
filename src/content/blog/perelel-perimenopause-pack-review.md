@@ -65,7 +65,7 @@ For most of my perimenopause patients, two or three additions round this out.
 
 **Magnesium glycinate at night.** The pack contains some magnesium in its multi, but not at the therapeutic glycinate dose I use for perimenopause sleep. The pairing works beautifully. I use [Pure Encapsulations Magnesium Glycinate through Fullscripts](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1ODk=). More on why in [the sleep post](/blog/perimenopause-sleep-the-5-things/).
 
-**A yearly labs check anyway.** The pack covers vitamin D at a reasonable 4,000 IU, but your actual number still matters. Iron needs in perimenopause also vary enough that a ferritin check once a year is worth the visit.
+**A yearly labs check anyway.** The pack covers vitamin D at a reasonable 4,000 IU, but your actual number still matters. Iron needs in perimenopause also vary enough that a ferritin check once a year is worth the visit, especially if you're noticing [more hair in the brush than you used to](/blog/perimenopause-hair-thinning-what-helps/). Low ferritin is one of the most common drivers nobody checks for.
 
 **The hormone conversation, separately.** Supplements are supportive, not replacement therapy. If the symptoms you're actually trying to fix are hormonal, this pack won't do that work on its own. [I wrote about what the real HRT workup should look like here.](/blog/hrt-what-nobody-tells-you/)
 

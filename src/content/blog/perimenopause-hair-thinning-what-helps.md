@@ -67,6 +67,8 @@ Not a dozen. Three.
 
 That's the list.
 
+If you'd rather have D3/K2 built into a daily pack instead of a standalone bottle, [I reviewed the Perelel Perimenopause Pack](/blog/perelel-perimenopause-pack-review/), which covers 4,000 IU D3 with MK-7 K2, methylated B12, and a clinical dose of ashwagandha in one packet. Pair it with iron only if your ferritin calls for it.
+
 ## Topicals and mechanical
 
 The supplements aren't the whole story. The top of your head matters too, and the research actually exists for a few of these.

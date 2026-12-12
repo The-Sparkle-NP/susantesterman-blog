@@ -52,6 +52,8 @@ Before the needle gets pointed at anything cosmetic, there's a protocol.
 
 **Boring skincare, consistently.** Topical tretinoin at night. Vitamin C in the morning. SPF daily, not just on sunny days. None of this is exciting. All of it matters more than most injectables.
 
+**A daily supplement foundation.** You don't need a shelf of bottles. Omega-3s, vitamin D with K2, and a methylated B-complex are the three I care about for women losing weight on a GLP-1 in perimenopause. [I reviewed the Perelel Perimenopause Pack](/blog/perelel-perimenopause-pack-review/) if you want one daily packet that covers all three without the research spiral.
+
 ## A smarter order of operations on injectables
 
 "Just get filler" is the reflex answer. It's also often the wrong first move, because most of what's deflating is deeper than filler can fix and the face is still a moving target.
