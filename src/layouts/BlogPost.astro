@@ -39,6 +39,12 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 		<Header />
 		<main>
 			<article>
+				{heroImage && (
+					<div class="hero-image">
+						<Image width={1200} height={700} src={heroImage} alt={heroImageAlt ?? ''} />
+					</div>
+				)}
+
 				<header class="post-header">
 					<a href={`/category/${category}/`} class="cat-link">
 						<span class={`tag ${category}`}>{categoryLabel}</span>
@@ -66,12 +72,6 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 						</p>
 					)}
 				</header>
-
-				{heroImage && (
-					<div class="hero-image">
-						<Image width={1200} height={700} src={heroImage} alt={heroImageAlt ?? ''} />
-					</div>
-				)}
 
 				<p class="affiliate-disclosure">
 					Some links below are affiliate. If you buy through them, I may earn a small commission at no extra cost to you. I only link what I use myself.
@@ -103,7 +103,7 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 			article { max-width: 100%; }
 			.post-header {
 				max-width: 720px;
-				margin: 2em auto 2em;
+				margin: 1.5em auto 2em;
 				padding: 0 1em;
 				text-align: center;
 			}
@@ -172,7 +172,7 @@ const categoryLabel = CATEGORIES.find((c) => c.slug === category)?.label ?? cate
 
 			.hero-image {
 				max-width: var(--wide-width);
-				margin: 0 auto 3em;
+				margin: 0 auto 0.5em;
 				padding: 0 1em;
 			}
 			.hero-image img {
