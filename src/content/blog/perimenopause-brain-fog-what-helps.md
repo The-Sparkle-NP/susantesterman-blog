@@ -2,8 +2,13 @@
 title: "Perimenopause brain fog: what's happening in your head and what actually helps"
 description: 'Why memory and word recall fall apart in perimenopause, the workup that should happen before any nootropic, and the supplements with actual evidence behind them.'
 pubDate: 'Dec 14 2026'
+heroImage: '../../assets/hero-perimenopause-brain-fog.jpg'
+heroImageAlt: "Cream editorial card. Left: headline reading 'Perimenopause brain fog, in four parts. A Nurse Practitioner's breakdown.' Right: a numbered list of the four causes (01 Estrogen, 02 Sleep debt, 03 Ferritin + B12, 04 Thyroid)."
+hideHeaderText: true
 category: 'wellness'
 tags: ['brain fog', 'perimenopause', 'cognition', 'hormones', 'supplements']
+pinterestPins:
+  - 'https://www.pinterest.com/pin/267823509089240116/'
 featured: false
 draft: false
 ---
