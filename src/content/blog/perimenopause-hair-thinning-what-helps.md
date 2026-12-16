@@ -44,14 +44,14 @@ If you're losing weight on a GLP-1, you have a built-in trigger. Rapid weight lo
 
 ## The workup that should happen first
 
-Not a biotin bottle. A lab panel.
+Not a biotin bottle. [A lab panel](/blog/perimenopause-labs-what-to-ask-for/).
 
 If a provider puts you on a hair supplement without checking these, that's a problem:
 
 - **Ferritin.** Target for hair is above 70, not "normal."
 - **Full thyroid panel.** TSH, free T4, free T3, and thyroid antibodies. TSH alone misses a lot.
 - **Vitamin D.** Low D correlates with telogen effluvium severity across multiple studies.
-- **Estrogen, progesterone, testosterone.** The full hormone workup I wrote about in [the HRT post](/blog/hrt-what-nobody-tells-you/).
+- **Estrogen, progesterone, testosterone.** [The full hormone workup is in the labs post](/blog/perimenopause-labs-what-to-ask-for/).
 
 Half the women I see for new shedding have a fixable lab, not a mystery.
 

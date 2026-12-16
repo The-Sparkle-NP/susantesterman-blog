@@ -20,7 +20,7 @@ The body has a narrow range of core temperature where it stays comfortable. In p
 
 Estrogen is the main driver, but not in the way most women are told. In perimenopause, estrogen doesn't quietly decline. It swings. High peaks and sharp valleys, often in the same week. The hypothalamus can't keep up with those swings, and that's what triggers the response. Progesterone falls earlier in perimenopause and more steadily. It has its own mild thermoregulatory effect, so losing it removes a layer of temperature stability on top of what estrogen is doing. Low testosterone, which is rarely tested in women, contributes to the fragmented sleep that makes a night with sweats feel worse than it is. Thyroid can mimic the whole picture, so it belongs in the workup.
 
-I wrote about the full workup in [the HRT post](/blog/hrt-what-nobody-tells-you/).
+I wrote about the full workup in [the labs post](/blog/perimenopause-labs-what-to-ask-for/).
 
 ## What makes it worse
 

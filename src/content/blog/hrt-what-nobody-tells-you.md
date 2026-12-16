@@ -32,7 +32,7 @@ Nobody told women that. The fear outlived the data by 20 years. Dr. Mary Claire 
 
 ## What should happen before HRT
 
-A full workup. Not one lab. Not just TSH.
+[A full workup](/blog/perimenopause-labs-what-to-ask-for/). Not one lab. Not just TSH.
 
 The panel should include:
 

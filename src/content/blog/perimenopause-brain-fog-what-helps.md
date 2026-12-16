@@ -29,7 +29,7 @@ Four things stack to make it worse in perimenopause, and they feed each other.
 
 **Sleep debt.** The 3 a.m. wake-up that starts in your late 30s shortens your deep sleep, which is when the brain clears metabolic waste and consolidates memory. One short night makes anyone foggy. Three months of them changes how your brain feels. If you've hit the 3 a.m. wall, I wrote about [why sleep breaks down and what I take for it](/blog/perimenopause-sleep-the-5-things/).
 
-**Low ferritin and low B12.** Iron carries oxygen to your brain, and B12 is required to build the myelin that insulates your nerves. Either one running low causes a slow, insidious cognitive drag that gets blamed on stress. Both are in the standard workup, and both are commonly missed.
+**Low ferritin and low B12.** Iron carries oxygen to your brain, and B12 is required to build the myelin that insulates your nerves. Either one running low causes a slow, insidious cognitive drag that gets blamed on stress. Both are in [the standard workup](/blog/perimenopause-labs-what-to-ask-for/), and both are commonly missed.
 
 **Thyroid.** Classic. A thyroid drifting out of range doesn't always show up on TSH alone. The full panel matters.
 
@@ -51,7 +51,7 @@ Any provider who sells you a cognition supplement without ordering these is doin
 - **Ferritin.** The lab's "normal" floor (around 15) is well below what most women need to feel functional. The 70+ target used for hair is a reasonable working floor for cognition too.
 - **Vitamin B12 and folate.** B12 deficiency is one of the commonly missed drivers of memory complaints in women over 40. Methylmalonic acid can confirm functional deficiency if the B12 number is borderline.
 - **Vitamin D.** Low D correlates with slower processing speed in multiple studies.
-- **Estrogen, progesterone, testosterone.** The full hormone workup from [the HRT post](/blog/hrt-what-nobody-tells-you/). Testosterone matters here too, more than most people realize. Low testosterone shows up as mental flatness and loss of drive.
+- **Estrogen, progesterone, testosterone.** [The full hormone workup is in the labs post](/blog/perimenopause-labs-what-to-ask-for/). Testosterone matters here too, more than most people realize. Low testosterone shows up as mental flatness and loss of drive.
 - **Fasting glucose and A1c.** Insulin resistance has its own flavor of cognitive drag, and HOMA-IR climbs faster around the menopausal transition. Worth knowing where you stand.
 
 Half the women I see for "I think I need a brain supplement" have a fixable lab, not a new baseline.
