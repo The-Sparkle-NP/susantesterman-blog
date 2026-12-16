@@ -24,11 +24,11 @@ Progesterone is the first hormone to fall in perimenopause, often five to ten ye
 
 The timing matters more than the number. You want this drawn around day 21 of your cycle, about a week after ovulation, when progesterone should be at its peak. A low day 21 level in a woman who still has periods is the earliest objective sign that the luteal phase is thinning out. That's the piece behind the anxiety, the short sleep, and the premenstrual week that now lasts two.
 
-### Estradiol, drawn more than once if you can
+### Estradiol, drawn alongside progesterone
 
-Estrogen in perimenopause doesn't quietly fall. It swings. A single estradiol on a single day tells you almost nothing about what your body is doing across the month.
+Estrogen in perimenopause doesn't quietly fall. It swings. One estradiol on one day can't catch that pattern on its own, which is why reading it in isolation either reassures you when it shouldn't or scares you when it shouldn't.
 
-The useful version is drawn twice: once early (day 3, when estrogen should be low) and once after ovulation (day 21, when it should be high). An estradiol can hit 500 to 800 in a perimenopausal woman and still be normal, which is why one snapshot either reassures you when it shouldn't or scares you when it shouldn't. Two draws in the same cycle show you the swings.
+I draw it on the same day as the day 21 progesterone. Two hormones, one stick, same point in the cycle. An estradiol that lands at 500 or 800 in a perimenopausal woman isn't a cancer alarm. It's a wave. The number matters less than what it tells you about where you are in a cycle that's gotten unpredictable.
 
 More on [why the swings and not a steady decline drive the symptoms](/blog/hrt-what-nobody-tells-you/) in the HRT post.
 
