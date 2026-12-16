@@ -4,6 +4,8 @@ description: 'The six labs that actually catch perimenopause patterns, how to ti
 pubDate: 'Dec 15 2026'
 category: 'wellness'
 tags: ['labs', 'perimenopause', 'hormones', 'thyroid', 'workup']
+pinterestPins:
+  - 'https://www.pinterest.com/pin/267823509089304056/'
 featured: false
 draft: false
 ---
