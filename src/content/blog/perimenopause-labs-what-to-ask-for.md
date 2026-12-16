@@ -18,25 +18,27 @@ This is the panel I run on every woman who walks in with the perimenopause patte
 
 ## The six labs
 
-### Progesterone, day 21
+One blood draw. Time it to around day 21 of your cycle if you have one, because progesterone has to be drawn about a week after ovulation to be useful. Everything else comes out of the same stick. If you don't have a cycle, draw whenever.
+
+### Progesterone
 
 Progesterone is the first hormone to fall in perimenopause, often five to ten years before anyone notices the periods changing. Most providers don't check it in a woman in her 40s because she's still cycling, so she must be fine.
 
-The timing matters more than the number. You want this drawn around day 21 of your cycle, about a week after ovulation, when progesterone should be at its peak. A low day 21 level in a woman who still has periods is the earliest objective sign that the luteal phase is thinning out. That's the piece behind the anxiety, the short sleep, and the premenstrual week that now lasts two.
+A low day 21 level in a woman who still has periods is the earliest objective sign that the luteal phase is thinning out. That's the piece behind the anxiety, the short sleep, and the premenstrual week that now lasts two.
 
-### Estradiol, drawn alongside progesterone
+### Estradiol
 
-Estrogen in perimenopause doesn't quietly fall. It swings. One estradiol on one day can't catch that pattern on its own, which is why reading it in isolation either reassures you when it shouldn't or scares you when it shouldn't.
+Estrogen in perimenopause doesn't quietly fall. It swings. Reading one estradiol in isolation either reassures you when it shouldn't or scares you when it shouldn't.
 
-I draw it on the same day as the day 21 progesterone. Two hormones, one stick, same point in the cycle. An estradiol that lands at 500 or 800 in a perimenopausal woman isn't a cancer alarm. It's a wave. The number matters less than what it tells you about where you are in a cycle that's gotten unpredictable.
+An estradiol that lands at 500 or 800 in a perimenopausal woman isn't a cancer alarm. It's a wave. The useful thing is reading the number alongside the day 21 progesterone and the symptom pattern, not as a standalone data point.
 
 More on [why the swings and not a steady decline drive the symptoms](/blog/hrt-what-nobody-tells-you/) in the HRT post.
 
 ### Total testosterone, SHBG, and albumin
 
-This is the lab most providers skip in women. Testosterone falls in women too, often starting in the mid-thirties. Low testosterone shows up as flatness, loss of drive, the gym that used to feel good no longer feeling good.
+The lab most providers skip in women. Testosterone falls in women too, often starting in the mid-thirties. Low testosterone shows up as flatness, loss of drive, the gym that used to feel good no longer feeling good.
 
-The technical note that matters: the direct "free testosterone" lab you see on most panels is unreliable in women. The way to actually know your free testosterone is to order total T, SHBG, and albumin, and let your provider calculate it from those three. The calculated value is the one we use.
+Ask for total T, SHBG, and albumin. The direct "free testosterone" lab on most panels is unreliable in women. Have your provider calculate free testosterone from those three values. The calculated number is the one we use.
 
 If your provider says "we don't check testosterone in women," find one who does. It's a standard hormone, not a specialty request.
 
@@ -46,29 +48,19 @@ If your provider says "we don't check testosterone in women," find one who does.
 
 Not TSH alone. TSH tells you what your pituitary thinks about your thyroid. It doesn't tell you what your thyroid is doing or whether your cells can use what it makes.
 
-The full panel:
-
-- **TSH**
-- **Free T4**, the inactive storage form
-- **Free T3**, the active form your cells actually use
-
-I see women every month whose TSH is in range but whose free T3 is on the floor. They've been told their thyroid is fine for years. It isn't.
+Ask for TSH, free T4, and free T3. Target for free T3 is the upper third of the reference range, not the floor. I see women every month whose TSH is "fine" but whose free T3 is on the floor. They've been told their thyroid is normal for years. It isn't.
 
 ### Ferritin
 
-Ferritin is iron storage. It's not the same as a CBC and it's not the same as serum iron. Both of those can look fine while ferritin is on the ground.
+Ferritin is iron storage. It's not the same as a CBC and not the same as serum iron. Both of those can look fine while ferritin is on the ground.
 
-The lab reference range usually starts at 15. That's the floor of "not iron deficient enough to be anemic." It isn't the floor of function. [For hair, cognition, and energy, the 70 target I use in the hair thinning workup](/blog/perimenopause-hair-thinning-what-helps/) is a reasonable working floor for perimenopause symptoms too.
-
-If you're at 18 or 22, you are technically in range and functionally depleted. Ask for the number, not the checkmark.
+Target is 70 or above, not the lab floor of 15 (which is just "not iron deficient enough to be anemic"). [The 70 target I use in the hair thinning workup](/blog/perimenopause-hair-thinning-what-helps/) is a reasonable floor for perimenopause symptoms too. If you're at 18 or 22, you're technically in range and functionally depleted. Ask for the number, not the checkmark.
 
 ### Vitamin D, 25-OH
 
-The lab floor for vitamin D is 30 ng/mL. My target in perimenopause is 50 to 80.
+Low D correlates with hair shedding severity, with mood and sleep disruption, and with bone turnover that's already picking up speed in your mid-forties.
 
-Low D correlates with hair shedding severity, with mood and sleep disruption, and with bone turnover that's already picking up speed in your mid-forties. One of the easiest things to move. One of the easiest things to miss.
-
-If you've been on a vitamin D supplement for six months and the level hasn't moved, you're either not absorbing it or the dose is too low.
+Target is 50 to 80, not the lab floor of 30. One of the easiest things to move, one of the easiest to miss. If you've been on a vitamin D supplement for six months and the level hasn't moved, you're either not absorbing it or the dose is too low.
 
 ## About biotin, before any draw
 
@@ -88,7 +80,7 @@ Running cortisol on a perimenopausal woman and selling her a supplement stack to
 
 ## What to do with the results
 
-A full panel at 44 almost always shows something. A day 21 progesterone that's half of where it should be. A TPO antibody creeping up. A ferritin at 22 instead of 70. A vitamin D at 31.
+A full panel at 44 almost always shows something. A day 21 progesterone that's half of where it should be. A free T3 on the floor. A ferritin at 22 instead of 70. A vitamin D at 31.
 
 Don't throw the whole supplement aisle at it. Fix the one or two things the labs actually flagged, give it three months, recheck. Hormones, iron, thyroid, and D all take at least that long to move.
 
