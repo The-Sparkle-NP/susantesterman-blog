@@ -92,6 +92,14 @@ A full panel at 44 almost always shows something. A day 21 progesterone that's h
 
 Don't throw the whole supplement aisle at it. Fix the one or two things the labs actually flagged, give it three months, recheck. Hormones, iron, thyroid, and D all take at least that long to move.
 
+If ferritin came back low, [Pure Encapsulations Iron-C](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtNzA1Mjg=). Iron bisglycinate paired with vitamin C, gentle on the gut. Only if your ferritin actually says you're low. Iron is a drug you can overdose on.
+
+If vitamin D is under 50, [Pure Encapsulations D3 & K2 4,000 IU](https://us.fullscript.com/s/edenwellnesskc/shop/product/U3ByZWU6OlByb2R1Y3QtMTAwMTc0). Dosed from your actual level, not guessing.
+
+If B12 is low or your CBC shows a high MCV, [a methylated B complex](https://www.amazon.com/s?k=thorne+basic+b+complex&tag=edenwellnessk-blog-20) replaces what food can't.
+
+Hormones don't have an over-the-counter version. If labs point to progesterone, estrogen, or testosterone, it's a provider conversation. That's what [the HRT post](/blog/hrt-what-nobody-tells-you/) is about.
+
 If every lab is clean and the symptoms are still there, [the hormone conversation](/blog/the-hormones-conversation-no-one-had-with-me/) is probably the next step. Bioidentical hormone replacement doesn't require abnormal labs to be appropriate.
 
 ## If a provider pushes back
