@@ -34,7 +34,7 @@ An estradiol that lands at 500 or 800 in a perimenopausal woman isn't a cancer a
 
 More on [why the swings and not a steady decline drive the symptoms](/blog/hrt-what-nobody-tells-you/) in the HRT post.
 
-### Total testosterone, SHBG, and albumin
+### Testosterone
 
 The lab most providers skip in women. Testosterone falls in women too, often starting in the mid-thirties. Low testosterone shows up as flatness, loss of drive, the gym that used to feel good no longer feeling good.
 
@@ -102,6 +102,6 @@ You're allowed to ask for the full panel. You're allowed to question the "in ran
 
 ## If you'd rather run it with someone
 
-If you'd rather have someone go through the workup with you instead of printing this post and arguing it at your annual, [come see me at Eden](https://edenwellnesskc.com). I run this panel on every perimenopausal patient. We read the results together.
+If you'd rather have someone go through the workup with you instead of doing it alone, [come see me at Eden](https://edenwellnesskc.com). I run this panel on every perimenopausal patient. We read the results together.
 
 — Susan
